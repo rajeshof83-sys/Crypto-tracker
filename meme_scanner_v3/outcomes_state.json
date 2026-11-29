@@ -88643,6 +88643,27 @@
       "detection_price": 0.0006012,
       "detection_liq": 54977.95,
       "peak_price": 0.0006012,
+      "captures": {
+        "price_1h": {
+          "price": 0.0004524,
+          "liquidity": 47932.68,
+          "volume_24h": 642178.67,
+          "captured_at": "2026-11-29T06:23:08.393820+00:00",
+          "hours_elapsed": 3.2
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii": {
+      "chain": "solana",
+      "pair_address": "9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii",
+      "symbol": "MemeGuys",
+      "tier": "T1",
+      "detection_time": "2026-11-29T06:22:57.308678+00:00",
+      "detection_price": 0.0006155,
+      "detection_liq": 56020.07,
+      "peak_price": 0.0006155,
       "captures": {},
       "outcome_label": null,
       "completed": false
