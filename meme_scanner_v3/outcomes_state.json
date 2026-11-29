@@ -88664,6 +88664,13 @@
           "volume_24h": 642178.67,
           "captured_at": "2026-11-29T06:23:08.393820+00:00",
           "hours_elapsed": 3.2
+        },
+        "price_6h": {
+          "price": 0.000408,
+          "liquidity": 45983.66,
+          "volume_24h": 949059.31,
+          "captured_at": "2026-11-29T12:24:45.384378+00:00",
+          "hours_elapsed": 9.2
         }
       },
       "outcome_label": null,
@@ -88677,7 +88684,7 @@
       "detection_time": "2026-11-29T06:22:57.308678+00:00",
       "detection_price": 0.0006155,
       "detection_liq": 56020.07,
-      "peak_price": 0.000672,
+      "peak_price": 0.0007389,
       "captures": {
         "price_1h": {
           "price": 0.000672,
@@ -88685,8 +88692,28 @@
           "volume_24h": 1107777.83,
           "captured_at": "2026-11-29T07:48:19.580995+00:00",
           "hours_elapsed": 1.4
+        },
+        "price_6h": {
+          "price": 0.0007389,
+          "liquidity": 62050.28,
+          "volume_24h": 1378594.09,
+          "captured_at": "2026-11-29T12:24:45.384378+00:00",
+          "hours_elapsed": 6.0
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA": {
+      "chain": "solana",
+      "pair_address": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
+      "symbol": "STEADY",
+      "tier": "T2",
+      "detection_time": "2026-11-29T12:24:33.104676+00:00",
+      "detection_price": 0.0005384,
+      "detection_liq": 103499.73,
+      "peak_price": 0.0005384,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
