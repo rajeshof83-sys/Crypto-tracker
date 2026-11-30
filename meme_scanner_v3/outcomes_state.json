@@ -88741,6 +88741,13 @@
           "volume_24h": 946062.31,
           "captured_at": "2026-11-29T18:49:16.285487+00:00",
           "hours_elapsed": 6.4
+        },
+        "price_24h": {
+          "price": 0.0006206,
+          "liquidity": 111849.7,
+          "volume_24h": 703523.77,
+          "captured_at": "2026-11-30T14:14:47.383288+00:00",
+          "hours_elapsed": 25.8
         }
       },
       "outcome_label": null,
@@ -88790,6 +88797,13 @@
           "volume_24h": 1567659.71,
           "captured_at": "2026-11-30T04:01:06.578464+00:00",
           "hours_elapsed": 1.1
+        },
+        "price_6h": {
+          "price": 0.01565,
+          "liquidity": 320386.21,
+          "volume_24h": 1501104.32,
+          "captured_at": "2026-11-30T14:14:47.383288+00:00",
+          "hours_elapsed": 11.4
         }
       },
       "outcome_label": null,
@@ -88803,7 +88817,7 @@
       "detection_time": "2026-11-30T04:00:52.606908+00:00",
       "detection_price": 7.797e-05,
       "detection_liq": 18747.43,
-      "peak_price": 7.922e-05,
+      "peak_price": 9.459e-05,
       "captures": {
         "price_1h": {
           "price": 7.922e-05,
@@ -88811,8 +88825,28 @@
           "volume_24h": 54322.07,
           "captured_at": "2026-11-30T08:22:53.121136+00:00",
           "hours_elapsed": 4.4
+        },
+        "price_6h": {
+          "price": 9.459e-05,
+          "liquidity": 20620.78,
+          "volume_24h": 55123.27,
+          "captured_at": "2026-11-30T14:14:47.383288+00:00",
+          "hours_elapsed": 10.2
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:6mBVQnyJf3Unm3WSL2NcJNA9ijRe7TfrCT6yhDMD7qvr": {
+      "chain": "solana",
+      "pair_address": "6mBVQnyJf3Unm3WSL2NcJNA9ijRe7TfrCT6yhDMD7qvr",
+      "symbol": "MOSTO",
+      "tier": "T2",
+      "detection_time": "2026-11-30T14:14:32.926152+00:00",
+      "detection_price": 6.836e-05,
+      "detection_liq": 17363.45,
+      "peak_price": 6.836e-05,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
