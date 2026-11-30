@@ -88671,10 +88671,17 @@
           "volume_24h": 949059.31,
           "captured_at": "2026-11-29T12:24:45.384378+00:00",
           "hours_elapsed": 9.2
+        },
+        "price_24h": {
+          "price": 1.563e-06,
+          "liquidity": 1782.95,
+          "volume_24h": 1040423.66,
+          "captured_at": "2026-11-30T04:01:06.578464+00:00",
+          "hours_elapsed": 24.8
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii": {
       "chain": "solana",
@@ -88768,7 +88775,28 @@
       "detection_time": "2026-11-30T02:52:32.262578+00:00",
       "detection_price": 0.01636,
       "detection_liq": 329173.12,
-      "peak_price": 0.01636,
+      "peak_price": 0.02207,
+      "captures": {
+        "price_1h": {
+          "price": 0.02207,
+          "liquidity": 384179.05,
+          "volume_24h": 1567659.71,
+          "captured_at": "2026-11-30T04:01:06.578464+00:00",
+          "hours_elapsed": 1.1
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:jXMoF7kEJUcGGXuT83ax8vzvLKbEjZmAoAZj6gfZZGh": {
+      "chain": "solana",
+      "pair_address": "jXMoF7kEJUcGGXuT83ax8vzvLKbEjZmAoAZj6gfZZGh",
+      "symbol": "Cooke",
+      "tier": "T2",
+      "detection_time": "2026-11-30T04:00:52.606908+00:00",
+      "detection_price": 7.797e-05,
+      "detection_liq": 18747.43,
+      "peak_price": 7.797e-05,
       "captures": {},
       "outcome_label": null,
       "completed": false
