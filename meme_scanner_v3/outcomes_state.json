@@ -88258,10 +88258,17 @@
           "volume_24h": 657936.34,
           "captured_at": "2026-11-24T16:30:19.246862+00:00",
           "hours_elapsed": 24.2
+        },
+        "price_7d": {
+          "price": 1.054e-05,
+          "liquidity": 8238.34,
+          "volume_24h": 2064.44,
+          "captured_at": "2026-11-30T17:17:39.085470+00:00",
+          "hours_elapsed": 169.0
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "bsc:0x7a88CA451215C92FbccD4EFb15424a67bf40EBF2": {
       "chain": "bsc",
@@ -88846,7 +88853,15 @@
       "detection_price": 6.836e-05,
       "detection_liq": 17363.45,
       "peak_price": 6.836e-05,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 5.501e-05,
+          "liquidity": 15512.0,
+          "volume_24h": 61013.93,
+          "captured_at": "2026-11-30T17:17:39.085470+00:00",
+          "hours_elapsed": 3.1
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
