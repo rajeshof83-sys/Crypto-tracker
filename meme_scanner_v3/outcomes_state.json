@@ -88818,6 +88818,13 @@
           "volume_24h": 1501104.32,
           "captured_at": "2026-11-30T14:14:47.383288+00:00",
           "hours_elapsed": 11.4
+        },
+        "price_24h": {
+          "price": 0.01317,
+          "liquidity": 301210.72,
+          "volume_24h": 926779.77,
+          "captured_at": "2026-12-01T04:53:51.009763+00:00",
+          "hours_elapsed": 26.0
         }
       },
       "outcome_label": null,
@@ -88831,7 +88838,7 @@
       "detection_time": "2026-11-30T04:00:52.606908+00:00",
       "detection_price": 7.797e-05,
       "detection_liq": 18747.43,
-      "peak_price": 9.459e-05,
+      "peak_price": 0.0001285,
       "captures": {
         "price_1h": {
           "price": 7.922e-05,
@@ -88846,6 +88853,13 @@
           "volume_24h": 55123.27,
           "captured_at": "2026-11-30T14:14:47.383288+00:00",
           "hours_elapsed": 10.2
+        },
+        "price_24h": {
+          "price": 0.0001285,
+          "liquidity": 24791.74,
+          "volume_24h": 42767.35,
+          "captured_at": "2026-12-01T04:53:51.009763+00:00",
+          "hours_elapsed": 24.9
         }
       },
       "outcome_label": null,
@@ -88887,7 +88901,35 @@
       "detection_time": "2026-11-30T22:35:48.050831+00:00",
       "detection_price": 4.268e-05,
       "detection_liq": 17317.06,
-      "peak_price": 4.268e-05,
+      "peak_price": 8.044e-05,
+      "captures": {
+        "price_1h": {
+          "price": 8.044e-05,
+          "liquidity": 24801.08,
+          "volume_24h": 126317.7,
+          "captured_at": "2026-12-01T04:53:51.009763+00:00",
+          "hours_elapsed": 6.3
+        },
+        "price_6h": {
+          "price": 8.044e-05,
+          "liquidity": 24801.08,
+          "volume_24h": 126317.7,
+          "captured_at": "2026-12-01T04:53:51.009763+00:00",
+          "hours_elapsed": 6.3
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:T8Mb3thRLA6TrrVfV1FKpBvKs2pYiuhkvCjY3Y7gxSZ": {
+      "chain": "solana",
+      "pair_address": "T8Mb3thRLA6TrrVfV1FKpBvKs2pYiuhkvCjY3Y7gxSZ",
+      "symbol": "FI",
+      "tier": "T1",
+      "detection_time": "2026-12-01T04:53:35.572668+00:00",
+      "detection_price": 0.0008849,
+      "detection_liq": 68704.98,
+      "peak_price": 0.0008849,
       "captures": {},
       "outcome_label": null,
       "completed": false
