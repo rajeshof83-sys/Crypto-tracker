@@ -88965,8 +88965,28 @@
           "volume_24h": 1169048.87,
           "captured_at": "2026-12-01T11:51:27.759844+00:00",
           "hours_elapsed": 7.0
+        },
+        "price_24h": {
+          "price": 0.0006962,
+          "liquidity": 65394.47,
+          "volume_24h": 2299282.44,
+          "captured_at": "2026-12-02T08:08:31.073413+00:00",
+          "hours_elapsed": 27.2
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:CNJR8yAhZxTqVXgFRCRTjKvqeCh3KCVTEqjDqsqG9pXp": {
+      "chain": "solana",
+      "pair_address": "CNJR8yAhZxTqVXgFRCRTjKvqeCh3KCVTEqjDqsqG9pXp",
+      "symbol": "BIBBLOOP",
+      "tier": "T1",
+      "detection_time": "2026-12-02T08:08:19.132995+00:00",
+      "detection_price": 0.0003102,
+      "detection_liq": 40369.99,
+      "peak_price": 0.0003102,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
