@@ -88503,10 +88503,17 @@
           "volume_24h": 398218.23,
           "captured_at": "2026-11-27T22:52:50.953210+00:00",
           "hours_elapsed": 27.1
+        },
+        "price_7d": {
+          "price": 7.021e-05,
+          "liquidity": 22073.72,
+          "volume_24h": 86176.72,
+          "captured_at": "2026-12-03T21:42:59.955271+00:00",
+          "hours_elapsed": 170.0
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:FbJUkdYU6DeDKnKUm4dJQkTZ5Y6U6939XbwWozDQqfzz": {
       "chain": "solana",
@@ -89070,6 +89077,40 @@
       "detection_price": 0.0001925,
       "detection_liq": 30025.78,
       "peak_price": 0.0001925,
+      "captures": {
+        "price_1h": {
+          "price": 0.0001222,
+          "liquidity": 23947.83,
+          "volume_24h": 202499.22,
+          "captured_at": "2026-12-03T21:42:59.955271+00:00",
+          "hours_elapsed": 4.3
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo": {
+      "chain": "solana",
+      "pair_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "symbol": "SQI",
+      "tier": "T1",
+      "detection_time": "2026-12-03T21:42:44.828270+00:00",
+      "detection_price": 0.000136,
+      "detection_liq": 25157.89,
+      "peak_price": 0.000136,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM": {
+      "chain": "solana",
+      "pair_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+      "symbol": "486",
+      "tier": "T2",
+      "detection_time": "2026-12-03T21:42:51.213333+00:00",
+      "detection_price": 6.421e-05,
+      "detection_liq": 18554.01,
+      "peak_price": 6.421e-05,
       "captures": {},
       "outcome_label": null,
       "completed": false
