@@ -89020,8 +89020,16 @@
       "detection_time": "2026-12-02T21:49:42.331297+00:00",
       "detection_price": 0.0003018,
       "detection_liq": 39158.54,
-      "peak_price": 0.0003018,
-      "captures": {},
+      "peak_price": 0.0003384,
+      "captures": {
+        "price_1h": {
+          "price": 0.0003384,
+          "liquidity": 41448.81,
+          "volume_24h": 707706.26,
+          "captured_at": "2026-12-03T00:03:33.213221+00:00",
+          "hours_elapsed": 2.2
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
