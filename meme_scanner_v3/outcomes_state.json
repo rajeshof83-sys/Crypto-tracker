@@ -88461,10 +88461,17 @@
           "volume_24h": 4354656.32,
           "captured_at": "2026-11-27T08:53:33.689600+00:00",
           "hours_elapsed": 24.2
+        },
+        "price_7d": {
+          "price": 2.926e-06,
+          "liquidity": 3053.79,
+          "volume_24h": 348537.65,
+          "captured_at": "2026-12-03T12:46:04.990933+00:00",
+          "hours_elapsed": 172.0
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "ethereum:0xE898877656f0579FfC4CAFd335134a38e8e270E4": {
       "chain": "ethereum",
@@ -89014,10 +89021,17 @@
           "volume_24h": 1490785.16,
           "captured_at": "2026-12-02T21:49:50.470748+00:00",
           "hours_elapsed": 13.7
+        },
+        "price_24h": {
+          "price": 1.865e-06,
+          "liquidity": 2089.29,
+          "volume_24h": 115299.47,
+          "captured_at": "2026-12-03T12:46:04.990933+00:00",
+          "hours_elapsed": 28.6
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:34joAtqzBMyA5vN4jAcUxGvL26GJMcn2UoDNsxZDz3VF": {
       "chain": "solana",
