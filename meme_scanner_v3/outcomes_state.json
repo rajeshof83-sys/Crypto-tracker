@@ -88622,10 +88622,17 @@
           "volume_24h": 419235.91,
           "captured_at": "2026-11-28T23:28:38.765939+00:00",
           "hours_elapsed": 24.6
+        },
+        "price_7d": {
+          "price": 1.424e-06,
+          "liquidity": 1623.42,
+          "volume_24h": 123.26,
+          "captured_at": "2026-12-05T00:59:08.710390+00:00",
+          "hours_elapsed": 170.1
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:D7yg57fPBWJYzMiJQYe4kMizuoZ8SeSVTbqMMcsxu9Pu": {
       "chain": "solana",
