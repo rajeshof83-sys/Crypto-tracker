@@ -89280,6 +89280,27 @@
       "detection_price": 0.000214,
       "detection_liq": 33006.98,
       "peak_price": 0.000214,
+      "captures": {
+        "price_1h": {
+          "price": 0.0001888,
+          "liquidity": 31329.1,
+          "volume_24h": 355878.36,
+          "captured_at": "2026-12-06T17:09:59.637759+00:00",
+          "hours_elapsed": 2.5
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P": {
+      "chain": "solana",
+      "pair_address": "44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P",
+      "symbol": "QROLL",
+      "tier": "T1",
+      "detection_time": "2026-12-06T17:09:49.024653+00:00",
+      "detection_price": 0.0004405,
+      "detection_liq": 44356.53,
+      "peak_price": 0.0004405,
       "captures": {},
       "outcome_label": null,
       "completed": false
