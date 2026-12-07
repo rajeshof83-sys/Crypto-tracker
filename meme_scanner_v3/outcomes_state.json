@@ -88972,10 +88972,17 @@
           "volume_24h": 24275.64,
           "captured_at": "2026-12-01T16:23:52.957348+00:00",
           "hours_elapsed": 26.2
+        },
+        "price_7d": {
+          "price": 2.551e-06,
+          "liquidity": 2306.02,
+          "volume_24h": 18471.75,
+          "captured_at": "2026-12-07T17:25:11.195470+00:00",
+          "hours_elapsed": 171.2
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:EAXrU2Zzce5AKejvkWX2p6sLNu1Dv1VLmgAnSJFw8Rgj": {
       "chain": "solana",
@@ -89315,6 +89322,13 @@
           "volume_24h": 418435.47,
           "captured_at": "2026-12-06T20:49:27.470659+00:00",
           "hours_elapsed": 6.2
+        },
+        "price_24h": {
+          "price": 0.0001295,
+          "liquidity": 25775.77,
+          "volume_24h": 246455.27,
+          "captured_at": "2026-12-07T17:25:11.195470+00:00",
+          "hours_elapsed": 26.8
         }
       },
       "outcome_label": null,
@@ -89343,10 +89357,17 @@
           "volume_24h": 683254.46,
           "captured_at": "2026-12-06T23:23:15.469989+00:00",
           "hours_elapsed": 6.2
+        },
+        "price_24h": {
+          "price": 3.348e-06,
+          "liquidity": 2913.25,
+          "volume_24h": 394154.35,
+          "captured_at": "2026-12-07T17:25:11.195470+00:00",
+          "hours_elapsed": 24.3
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:9KU1S9UT4VAy5jRGaA1NAbfjJzfudQvCekkKJoGYusUF": {
       "chain": "solana",
@@ -89448,6 +89469,13 @@
           "volume_24h": 1032995.64,
           "captured_at": "2026-12-07T11:10:31.938739+00:00",
           "hours_elapsed": 3.0
+        },
+        "price_6h": {
+          "price": 1.932e-06,
+          "liquidity": 2102.29,
+          "volume_24h": 1033292.01,
+          "captured_at": "2026-12-07T17:25:11.195470+00:00",
+          "hours_elapsed": 9.2
         }
       },
       "outcome_label": null,
