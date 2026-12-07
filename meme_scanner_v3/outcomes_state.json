@@ -89350,6 +89350,13 @@
           "volume_24h": 682782.2,
           "captured_at": "2026-12-06T22:26:56.717960+00:00",
           "hours_elapsed": 2.4
+        },
+        "price_6h": {
+          "price": 4.184e-05,
+          "liquidity": 13444.06,
+          "volume_24h": 939207.59,
+          "captured_at": "2026-12-07T02:47:20.939880+00:00",
+          "hours_elapsed": 6.7
         }
       },
       "outcome_label": null,
@@ -89373,6 +89380,19 @@
           "hours_elapsed": 1.1
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:JCdUsEnmiR6EdBcoULLXqutLgSbfxS3cL7ptHZtE9UUf": {
+      "chain": "solana",
+      "pair_address": "JCdUsEnmiR6EdBcoULLXqutLgSbfxS3cL7ptHZtE9UUf",
+      "symbol": "SCHROD",
+      "tier": "T1",
+      "detection_time": "2026-12-07T02:47:05.049249+00:00",
+      "detection_price": 0.0004081,
+      "detection_liq": 42380.59,
+      "peak_price": 0.0004081,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
