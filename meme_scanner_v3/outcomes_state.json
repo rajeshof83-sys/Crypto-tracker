@@ -89515,6 +89515,19 @@
       },
       "outcome_label": "rug",
       "completed": true
+    },
+    "solana:k4APcjJyJp8s7FCBxifaf4kGhHT9R3SGZTjiDga4EAj": {
+      "chain": "solana",
+      "pair_address": "k4APcjJyJp8s7FCBxifaf4kGhHT9R3SGZTjiDga4EAj",
+      "symbol": "jim",
+      "tier": "T1",
+      "detection_time": "2026-12-08T20:27:21.197433+00:00",
+      "detection_price": 0.0001415,
+      "detection_liq": 41186.36,
+      "peak_price": 0.0001415,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
     }
   }
 }
