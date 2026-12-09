@@ -89560,6 +89560,27 @@
       "detection_price": 0.0002151,
       "detection_liq": 35735.41,
       "peak_price": 0.0002151,
+      "captures": {
+        "price_1h": {
+          "price": 0.000138,
+          "liquidity": 28393.0,
+          "volume_24h": 544367.5,
+          "captured_at": "2026-12-09T19:15:42.053760+00:00",
+          "hours_elapsed": 4.0
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "bsc:0x8791faee4fCdb72b6B6A743B792FE8573F5bEa40": {
+      "chain": "bsc",
+      "pair_address": "0x8791faee4fCdb72b6B6A743B792FE8573F5bEa40",
+      "symbol": "BELG",
+      "tier": "T1",
+      "detection_time": "2026-12-09T19:15:30.737900+00:00",
+      "detection_price": 0.0002222,
+      "detection_liq": 37108.73,
+      "peak_price": 0.0002222,
       "captures": {},
       "outcome_label": null,
       "completed": false
