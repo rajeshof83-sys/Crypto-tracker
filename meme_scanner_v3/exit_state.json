@@ -56626,7 +56626,7 @@
       "peak_safety": 8
     },
     "solana:DLLmWjmFYRZmBwSbniwtfDkrpkG5RL1GSnXAXyoEK9JD": {
-      "peak_liq": 12637.56,
+      "peak_liq": 13269.66,
       "peak_vol": 4509.51,
       "peak_safety": 9
     },
@@ -57277,8 +57277,18 @@
     },
     "bsc:0x8791faee4fCdb72b6B6A743B792FE8573F5bEa40": {
       "peak_liq": 37108.73,
-      "peak_vol": 662836.36,
+      "peak_vol": 719225.19,
       "peak_safety": 9
+    },
+    "solana:83t468bYZMythDQeBMnzF9nkSJELFyH7P4o24pUqBxAj": {
+      "peak_liq": 7959.68,
+      "peak_vol": 66325.03,
+      "peak_safety": 9
+    },
+    "solana:uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye": {
+      "peak_liq": 59865.53,
+      "peak_vol": 94125.92,
+      "peak_safety": 10
     }
   },
   "consecutive_negative": {
@@ -68737,7 +68747,9 @@
     "solana:CNbeNT5d95b9NgSYVbG3j1GJUr9YwECwHSF29emQvBuq": 1,
     "solana:6vc9aXRd3bTcYPiPa8RcRo3kWEmr4Mk4sdabK43KSqf1": 0,
     "solana:AK2UkWczqSB7RRZnJ5cXGMQJAJMHUgGQQmSPbtjqUabY": 0,
-    "bsc:0x8791faee4fCdb72b6B6A743B792FE8573F5bEa40": 0
+    "bsc:0x8791faee4fCdb72b6B6A743B792FE8573F5bEa40": 0,
+    "solana:83t468bYZMythDQeBMnzF9nkSJELFyH7P4o24pUqBxAj": 1,
+    "solana:uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye": 0
   },
   "exit_alerts_sent": {}
 }
