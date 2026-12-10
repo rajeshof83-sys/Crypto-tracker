@@ -89146,7 +89146,7 @@
       "detection_time": "2026-12-03T17:24:45.849843+00:00",
       "detection_price": 0.0001925,
       "detection_liq": 30025.78,
-      "peak_price": 0.0001925,
+      "peak_price": 0.0002209,
       "captures": {
         "price_1h": {
           "price": 0.0001222,
@@ -89168,10 +89168,17 @@
           "volume_24h": 113053.25,
           "captured_at": "2026-12-04T17:58:52.406442+00:00",
           "hours_elapsed": 24.6
+        },
+        "price_7d": {
+          "price": 0.0002209,
+          "liquidity": 31400.06,
+          "volume_24h": 60972.61,
+          "captured_at": "2026-12-10T21:11:02.082490+00:00",
+          "hours_elapsed": 171.8
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo": {
       "chain": "solana",
@@ -89616,6 +89623,13 @@
           "volume_24h": 667411.87,
           "captured_at": "2026-12-10T01:20:28.192651+00:00",
           "hours_elapsed": 6.1
+        },
+        "price_24h": {
+          "price": 8.513e-05,
+          "liquidity": 23171.02,
+          "volume_24h": 466095.88,
+          "captured_at": "2026-12-10T21:11:02.082490+00:00",
+          "hours_elapsed": 25.9
         }
       },
       "outcome_label": null,
@@ -89637,8 +89651,28 @@
           "volume_24h": 1042830.44,
           "captured_at": "2026-12-10T16:33:55.387067+00:00",
           "hours_elapsed": 1.9
+        },
+        "price_6h": {
+          "price": 0.001347,
+          "liquidity": 145674.31,
+          "volume_24h": 1086808.74,
+          "captured_at": "2026-12-10T21:11:02.082490+00:00",
+          "hours_elapsed": 6.5
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:6WZsMoQwfnF8BocbDChFhjk6eX7tG8x6Fz9zfiY93jc8": {
+      "chain": "solana",
+      "pair_address": "6WZsMoQwfnF8BocbDChFhjk6eX7tG8x6Fz9zfiY93jc8",
+      "symbol": "QLAUDIA",
+      "tier": "T1",
+      "detection_time": "2026-12-10T21:10:55.132858+00:00",
+      "detection_price": 0.0005678,
+      "detection_liq": 49263.61,
+      "peak_price": 0.0005678,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
