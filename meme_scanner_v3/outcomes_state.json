@@ -89294,10 +89294,17 @@
           "volume_24h": 564027.63,
           "captured_at": "2026-12-05T14:37:37.808011+00:00",
           "hours_elapsed": 25.1
+        },
+        "price_7d": {
+          "price": 1.082e-07,
+          "liquidity": 77016.66,
+          "volume_24h": 167418.4,
+          "captured_at": "2026-12-11T15:31:52.351663+00:00",
+          "hours_elapsed": 170.0
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "winner",
+      "completed": true
     },
     "solana:CmNhLREBrAe4h5AjXqmq9uYgX4nAcoGwiwA9GSdLpuL6": {
       "chain": "solana",
@@ -89672,6 +89679,13 @@
           "volume_24h": 1086808.74,
           "captured_at": "2026-12-10T21:11:02.082490+00:00",
           "hours_elapsed": 6.5
+        },
+        "price_24h": {
+          "price": 0.0009533,
+          "liquidity": 64206.99,
+          "volume_24h": 843402.94,
+          "captured_at": "2026-12-11T15:31:52.351663+00:00",
+          "hours_elapsed": 24.8
         }
       },
       "outcome_label": null,
@@ -89713,8 +89727,16 @@
       "detection_time": "2026-12-11T12:13:07.930122+00:00",
       "detection_price": 0.0001157,
       "detection_liq": 22256.94,
-      "peak_price": 0.0001157,
-      "captures": {},
+      "peak_price": 0.0002286,
+      "captures": {
+        "price_1h": {
+          "price": 0.0002286,
+          "liquidity": 31487.61,
+          "volume_24h": 443601.81,
+          "captured_at": "2026-12-11T15:31:52.351663+00:00",
+          "hours_elapsed": 3.3
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
