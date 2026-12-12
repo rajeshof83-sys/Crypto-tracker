@@ -89774,6 +89774,32 @@
       },
       "outcome_label": null,
       "completed": false
+    },
+    "bsc:0x36777C299eec7b6Ac16DdEf816A1334D6ce1BB4e": {
+      "chain": "bsc",
+      "pair_address": "0x36777C299eec7b6Ac16DdEf816A1334D6ce1BB4e",
+      "symbol": "\u4e01\u672a",
+      "tier": "T2",
+      "detection_time": "2026-12-12T06:01:27.718774+00:00",
+      "detection_price": 0.000159,
+      "detection_liq": 35047.08,
+      "peak_price": 0.000159,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8": {
+      "chain": "solana",
+      "pair_address": "BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8",
+      "symbol": "hacked",
+      "tier": "T2",
+      "detection_time": "2026-12-12T06:01:30.278137+00:00",
+      "detection_price": 0.0001679,
+      "detection_liq": 28543.9,
+      "peak_price": 0.0001679,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
     }
   }
 }
