@@ -90029,8 +90029,28 @@
           "volume_24h": 500281.71,
           "captured_at": "2026-12-15T07:51:16.913860+00:00",
           "hours_elapsed": 2.7
+        },
+        "price_6h": {
+          "price": 0.0001686,
+          "liquidity": 26386.67,
+          "volume_24h": 513387.22,
+          "captured_at": "2026-12-15T11:14:31.438407+00:00",
+          "hours_elapsed": 6.1
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe": {
+      "chain": "solana",
+      "pair_address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+      "symbol": "CLANKER",
+      "tier": "T2",
+      "detection_time": "2026-12-15T11:14:24.382926+00:00",
+      "detection_price": 0.0004829,
+      "detection_liq": 49937.84,
+      "peak_price": 0.0004829,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
