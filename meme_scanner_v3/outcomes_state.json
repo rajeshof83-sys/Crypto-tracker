@@ -89958,7 +89958,7 @@
       "detection_time": "2026-12-14T02:04:39.780372+00:00",
       "detection_price": 0.0005156,
       "detection_liq": 113325.38,
-      "peak_price": 0.0005156,
+      "peak_price": 0.0005779,
       "captures": {
         "price_1h": {
           "price": 0.0004367,
@@ -89973,6 +89973,13 @@
           "volume_24h": 790481.87,
           "captured_at": "2026-12-14T08:18:30.314321+00:00",
           "hours_elapsed": 6.2
+        },
+        "price_24h": {
+          "price": 0.0005779,
+          "liquidity": 119265.13,
+          "volume_24h": 396493.64,
+          "captured_at": "2026-12-15T05:07:41.467479+00:00",
+          "hours_elapsed": 27.1
         }
       },
       "outcome_label": null,
@@ -90003,6 +90010,19 @@
           "hours_elapsed": 10.0
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14": {
+      "chain": "solana",
+      "pair_address": "GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14",
+      "symbol": "PEARL",
+      "tier": "T1",
+      "detection_time": "2026-12-15T05:07:34.485686+00:00",
+      "detection_price": 0.0001677,
+      "detection_liq": 26129.76,
+      "peak_price": 0.0001677,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
