@@ -90099,6 +90099,13 @@
           "volume_24h": 468257.54,
           "captured_at": "2026-12-16T01:12:08.717396+00:00",
           "hours_elapsed": 5.5
+        },
+        "price_6h": {
+          "price": 6.397e-05,
+          "liquidity": 19692.2,
+          "volume_24h": 495527.44,
+          "captured_at": "2026-12-16T04:49:39.540384+00:00",
+          "hours_elapsed": 9.1
         }
       },
       "outcome_label": null,
@@ -90113,6 +90120,27 @@
       "detection_price": 0.0002361,
       "detection_liq": 29842.58,
       "peak_price": 0.0002361,
+      "captures": {
+        "price_1h": {
+          "price": 0.0002023,
+          "liquidity": 27922.61,
+          "volume_24h": 318135.55,
+          "captured_at": "2026-12-16T04:49:39.540384+00:00",
+          "hours_elapsed": 3.6
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby": {
+      "chain": "solana",
+      "pair_address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+      "symbol": "Jesus",
+      "tier": "T2",
+      "detection_time": "2026-12-16T04:49:32.604160+00:00",
+      "detection_price": 0.0002921,
+      "detection_liq": 46596.03,
+      "peak_price": 0.0002921,
       "captures": {},
       "outcome_label": null,
       "completed": false
