@@ -90204,6 +90204,13 @@
           "volume_24h": 251015.92,
           "captured_at": "2026-12-16T11:51:30.643658+00:00",
           "hours_elapsed": 7.0
+        },
+        "price_24h": {
+          "price": 0.0001569,
+          "liquidity": 34077.45,
+          "volume_24h": 175142.71,
+          "captured_at": "2026-12-17T05:08:00.901884+00:00",
+          "hours_elapsed": 24.3
         }
       },
       "outcome_label": null,
@@ -90217,7 +90224,7 @@
       "detection_time": "2026-12-16T22:43:47.916534+00:00",
       "detection_price": 0.0006379,
       "detection_liq": 51108.97,
-      "peak_price": 0.0006509,
+      "peak_price": 0.0006695,
       "captures": {
         "price_1h": {
           "price": 0.0006509,
@@ -90225,8 +90232,28 @@
           "volume_24h": 1134423.21,
           "captured_at": "2026-12-17T00:31:32.380427+00:00",
           "hours_elapsed": 1.8
+        },
+        "price_6h": {
+          "price": 0.0006695,
+          "liquidity": 53631.18,
+          "volume_24h": 1404923.7,
+          "captured_at": "2026-12-17T05:08:00.901884+00:00",
+          "hours_elapsed": 6.4
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "ethereum:0x146efaf1c8c824227c45a58bb9b609774f33e88db6a6de6f3eba712dd6e15de3": {
+      "chain": "ethereum",
+      "pair_address": "0x146efaf1c8c824227c45a58bb9b609774f33e88db6a6de6f3eba712dd6e15de3",
+      "symbol": "ETHER",
+      "tier": "T1",
+      "detection_time": "2026-12-17T05:07:49.377707+00:00",
+      "detection_price": 0.0001835,
+      "detection_liq": 69823.23,
+      "peak_price": 0.0001835,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
