@@ -89699,7 +89699,7 @@
       "detection_time": "2026-12-10T14:41:41.916939+00:00",
       "detection_price": 0.001873,
       "detection_liq": 174198.04,
-      "peak_price": 0.001873,
+      "peak_price": 0.002569,
       "captures": {
         "price_1h": {
           "price": 0.001858,
@@ -89721,10 +89721,17 @@
           "volume_24h": 843402.94,
           "captured_at": "2026-12-11T15:31:52.351663+00:00",
           "hours_elapsed": 24.8
+        },
+        "price_7d": {
+          "price": 0.002569,
+          "liquidity": 173298.13,
+          "volume_24h": 338226.42,
+          "captured_at": "2026-12-17T16:35:17.059791+00:00",
+          "hours_elapsed": 169.9
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:6WZsMoQwfnF8BocbDChFhjk6eX7tG8x6Fz9zfiY93jc8": {
       "chain": "solana",
