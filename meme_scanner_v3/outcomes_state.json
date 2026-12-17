@@ -90246,10 +90246,17 @@
           "volume_24h": 1404923.7,
           "captured_at": "2026-12-17T05:08:00.901884+00:00",
           "hours_elapsed": 6.4
+        },
+        "price_24h": {
+          "price": 1.494e-06,
+          "liquidity": 1626.15,
+          "volume_24h": 420325.75,
+          "captured_at": "2026-12-17T22:58:09.587617+00:00",
+          "hours_elapsed": 24.2
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "ethereum:0x146efaf1c8c824227c45a58bb9b609774f33e88db6a6de6f3eba712dd6e15de3": {
       "chain": "ethereum",
