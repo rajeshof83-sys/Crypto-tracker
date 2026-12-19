@@ -90337,6 +90337,13 @@
           "volume_24h": 881037.42,
           "captured_at": "2026-12-19T05:33:45.239709+00:00",
           "hours_elapsed": 1.1
+        },
+        "price_6h": {
+          "price": 0.0001473,
+          "liquidity": 26777.39,
+          "volume_24h": 1242297.58,
+          "captured_at": "2026-12-19T10:31:37.941850+00:00",
+          "hours_elapsed": 6.0
         }
       },
       "outcome_label": null,
@@ -90360,6 +90367,19 @@
           "hours_elapsed": 1.1
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:611GXrcNGJKgacHTFW21Ncy8Edz46PACJJg8Z7YBBRT5": {
+      "chain": "solana",
+      "pair_address": "611GXrcNGJKgacHTFW21Ncy8Edz46PACJJg8Z7YBBRT5",
+      "symbol": "SANTAMUS",
+      "tier": "T1",
+      "detection_time": "2026-12-19T10:31:25.361612+00:00",
+      "detection_price": 0.0002752,
+      "detection_liq": 34180.35,
+      "peak_price": 0.0002752,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
