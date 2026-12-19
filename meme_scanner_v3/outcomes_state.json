@@ -89882,10 +89882,17 @@
           "volume_24h": 438126.58,
           "captured_at": "2026-12-13T06:02:13.440063+00:00",
           "hours_elapsed": 24.0
+        },
+        "price_7d": {
+          "price": 3.311e-05,
+          "liquidity": 16363.66,
+          "volume_24h": 5873.74,
+          "captured_at": "2026-12-19T06:48:05.186403+00:00",
+          "hours_elapsed": 168.8
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8": {
       "chain": "solana",
@@ -89917,10 +89924,17 @@
           "volume_24h": 483781.96,
           "captured_at": "2026-12-13T06:02:13.440063+00:00",
           "hours_elapsed": 24.0
+        },
+        "price_7d": {
+          "price": 0.0001711,
+          "liquidity": 31455.35,
+          "volume_24h": 24749.08,
+          "captured_at": "2026-12-19T06:48:05.186403+00:00",
+          "hours_elapsed": 168.8
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "winner",
+      "completed": true
     },
     "solana:EYnZXx1KbDhng8dMmBjXBzviLhuzkTxMVj8ivekJyCKy": {
       "chain": "solana",
@@ -90325,6 +90339,19 @@
           "hours_elapsed": 1.1
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:EW1Q8HCf9eu9UwjZzvdjSz4QjtgbmA1e8qM9H1bMji3a": {
+      "chain": "solana",
+      "pair_address": "EW1Q8HCf9eu9UwjZzvdjSz4QjtgbmA1e8qM9H1bMji3a",
+      "symbol": "SCLAUDE",
+      "tier": "T1",
+      "detection_time": "2026-12-19T06:47:54.261732+00:00",
+      "detection_price": 0.0001936,
+      "detection_liq": 28538.58,
+      "peak_price": 0.0001936,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
