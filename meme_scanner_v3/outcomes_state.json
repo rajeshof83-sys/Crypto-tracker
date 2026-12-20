@@ -90498,7 +90498,15 @@
       "detection_price": 0.0001588,
       "detection_liq": 28247.69,
       "peak_price": 0.0001588,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 0.0001352,
+          "liquidity": 26354.23,
+          "volume_24h": 521153.41,
+          "captured_at": "2026-12-20T22:41:19.942320+00:00",
+          "hours_elapsed": 1.1
+        }
+      },
       "outcome_label": null,
       "completed": false
     },
@@ -90511,7 +90519,15 @@
       "detection_price": 0.0002033,
       "detection_liq": 38970.17,
       "peak_price": 0.0002033,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 0.0001137,
+          "liquidity": 28619.87,
+          "volume_24h": 469812.56,
+          "captured_at": "2026-12-20T22:41:19.942320+00:00",
+          "hours_elapsed": 1.1
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
