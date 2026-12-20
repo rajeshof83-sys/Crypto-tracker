@@ -90488,6 +90488,32 @@
       },
       "outcome_label": null,
       "completed": false
+    },
+    "solana:JAJAEj3FMvMod3FvJoWCHFA3AAx8WuRH7dYyLWXCHfhe": {
+      "chain": "solana",
+      "pair_address": "JAJAEj3FMvMod3FvJoWCHFA3AAx8WuRH7dYyLWXCHfhe",
+      "symbol": "ETHCH",
+      "tier": "T1",
+      "detection_time": "2026-12-20T21:37:48.155577+00:00",
+      "detection_price": 0.0001588,
+      "detection_liq": 28247.69,
+      "peak_price": 0.0001588,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg": {
+      "chain": "solana",
+      "pair_address": "7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg",
+      "symbol": "RUNES",
+      "tier": "T2",
+      "detection_time": "2026-12-20T21:37:53.522042+00:00",
+      "detection_price": 0.0002033,
+      "detection_liq": 38970.17,
+      "peak_price": 0.0002033,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
     }
   }
 }
