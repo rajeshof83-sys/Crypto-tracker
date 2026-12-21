@@ -90526,6 +90526,13 @@
           "volume_24h": 521153.41,
           "captured_at": "2026-12-20T22:41:19.942320+00:00",
           "hours_elapsed": 1.1
+        },
+        "price_6h": {
+          "price": 2.591e-05,
+          "liquidity": 12123.38,
+          "volume_24h": 666103.39,
+          "captured_at": "2026-12-21T04:43:10.651542+00:00",
+          "hours_elapsed": 7.1
         }
       },
       "outcome_label": null,
@@ -90547,6 +90554,13 @@
           "volume_24h": 469812.56,
           "captured_at": "2026-12-20T22:41:19.942320+00:00",
           "hours_elapsed": 1.1
+        },
+        "price_6h": {
+          "price": 9.767e-05,
+          "liquidity": 26476.33,
+          "volume_24h": 586952.19,
+          "captured_at": "2026-12-21T04:43:10.651542+00:00",
+          "hours_elapsed": 7.1
         }
       },
       "outcome_label": null,
@@ -90561,7 +90575,15 @@
       "detection_price": 0.0003114,
       "detection_liq": 37520.15,
       "peak_price": 0.0003114,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 6.889e-05,
+          "liquidity": 17283.93,
+          "volume_24h": 1287127.75,
+          "captured_at": "2026-12-21T04:43:10.651542+00:00",
+          "hours_elapsed": 2.2
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
