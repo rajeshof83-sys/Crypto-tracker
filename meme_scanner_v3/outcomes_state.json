@@ -90582,8 +90582,28 @@
           "volume_24h": 1287127.75,
           "captured_at": "2026-12-21T04:43:10.651542+00:00",
           "hours_elapsed": 2.2
+        },
+        "price_6h": {
+          "price": 1.378e-06,
+          "liquidity": 1572.82,
+          "volume_24h": 1396235.88,
+          "captured_at": "2026-12-21T09:27:41.686424+00:00",
+          "hours_elapsed": 7.0
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:8NN5gZTdtkvkqJPaUpa6m1qSo561iR1pErkyE9GuxTbV": {
+      "chain": "solana",
+      "pair_address": "8NN5gZTdtkvkqJPaUpa6m1qSo561iR1pErkyE9GuxTbV",
+      "symbol": "SPEPE",
+      "tier": "T1",
+      "detection_time": "2026-12-21T09:27:27.419186+00:00",
+      "detection_price": 0.0007827,
+      "detection_liq": 58463.97,
+      "peak_price": 0.0007827,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
