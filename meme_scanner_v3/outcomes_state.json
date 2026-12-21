@@ -90043,10 +90043,17 @@
           "volume_24h": 396493.64,
           "captured_at": "2026-12-15T05:07:41.467479+00:00",
           "hours_elapsed": 27.1
+        },
+        "price_7d": {
+          "price": 0.000191,
+          "liquidity": 71375.79,
+          "volume_24h": 14258.26,
+          "captured_at": "2026-12-21T02:29:43.983812+00:00",
+          "hours_elapsed": 168.4
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:Euc2qRaj8pkQN1HoBGRbKQfpznLQ9oHujJvewW1WruDp": {
       "chain": "solana",
@@ -90542,6 +90549,19 @@
           "hours_elapsed": 1.1
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF": {
+      "chain": "solana",
+      "pair_address": "YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF",
+      "symbol": "SCLAUDE",
+      "tier": "T1",
+      "detection_time": "2026-12-21T02:29:30.702590+00:00",
+      "detection_price": 0.0003114,
+      "detection_liq": 37520.15,
+      "peak_price": 0.0003114,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
