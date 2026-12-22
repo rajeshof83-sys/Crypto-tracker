@@ -37721,17 +37721,6 @@
     ],
     "solana:5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z": [
       {
-        "timestamp": "2026-12-19T02:10:18.093189+00:00",
-        "liquidity": 99815.29,
-        "volume_24h": 61423.72,
-        "vol_liq_ratio": 0.6153738570513596,
-        "price_change_6h": 1.01,
-        "safety_score": 9,
-        "price_usd": 0.0003485,
-        "buys_24h": 8519,
-        "sells_24h": 3276
-      },
-      {
         "timestamp": "2026-12-19T04:28:28.842023+00:00",
         "liquidity": 114749.52,
         "volume_24h": 79632.88,
@@ -37939,6 +37928,17 @@
         "price_usd": 0.0006181,
         "buys_24h": 2382,
         "sells_24h": 1245
+      },
+      {
+        "timestamp": "2026-12-22T23:43:15.232994+00:00",
+        "liquidity": 139554.16,
+        "volume_24h": 84202.9,
+        "vol_liq_ratio": 0.6033707630069931,
+        "price_change_6h": 14.08,
+        "safety_score": 10,
+        "price_usd": 0.0006455,
+        "buys_24h": 3794,
+        "sells_24h": 1813
       }
     ],
     "solana:HwMiL95CdzRdywJJwoPtASN8cAA2poTD28KMqxTxxYJ8": [
@@ -94216,17 +94216,6 @@
     ],
     "solana:AypFy111g9Nt1JvUNYmtJd9iS2m8C3PbVEosmX9ecHEu": [
       {
-        "timestamp": "2026-06-20T20:18:22.118698+00:00",
-        "liquidity": 82214.26,
-        "volume_24h": 53149.2,
-        "vol_liq_ratio": 0.6464717921197612,
-        "price_change_6h": 7.76,
-        "safety_score": 10,
-        "price_usd": 0.0007519,
-        "buys_24h": 697,
-        "sells_24h": 807
-      },
-      {
         "timestamp": "2026-06-22T18:17:51.354724+00:00",
         "liquidity": 77445.84,
         "volume_24h": 21970.66,
@@ -94434,6 +94423,17 @@
         "price_usd": 0.003308,
         "buys_24h": 11471,
         "sells_24h": 10702
+      },
+      {
+        "timestamp": "2026-12-22T23:43:01.490156+00:00",
+        "liquidity": 124647.28,
+        "volume_24h": 39778.28,
+        "vol_liq_ratio": 0.3191267390672303,
+        "price_change_6h": 7.38,
+        "safety_score": 10,
+        "price_usd": 0.00181,
+        "buys_24h": 20288,
+        "sells_24h": 19949
       }
     ],
     "solana:8aaFiizVXWqvSRhX1bft7yQU7FNV7FzygvUjEp7xseLF": [
@@ -811708,39 +811708,6 @@
     ],
     "solana:B1MJhdYiP3T6UqYhoiPJ1HZA1g3YxJBVFYsNJUCB5CgD": [
       {
-        "timestamp": "2026-12-13T07:23:29.820365+00:00",
-        "liquidity": 16749.96,
-        "volume_24h": 21363.83,
-        "vol_liq_ratio": 1.2754555831775123,
-        "price_change_6h": -9.63,
-        "safety_score": 9,
-        "price_usd": 6.129e-05,
-        "buys_24h": 354,
-        "sells_24h": 291
-      },
-      {
-        "timestamp": "2026-12-13T10:10:18.857304+00:00",
-        "liquidity": 16724.63,
-        "volume_24h": 22454.69,
-        "vol_liq_ratio": 1.3426120637646393,
-        "price_change_6h": 0.25,
-        "safety_score": 9,
-        "price_usd": 6.117e-05,
-        "buys_24h": 367,
-        "sells_24h": 303
-      },
-      {
-        "timestamp": "2026-12-21T04:41:53.091567+00:00",
-        "liquidity": 15087.3,
-        "volume_24h": 23170.59,
-        "vol_liq_ratio": 1.5357678312222864,
-        "price_change_6h": 150.0,
-        "safety_score": 9,
-        "price_usd": 4.849e-05,
-        "buys_24h": 403,
-        "sells_24h": 276
-      },
-      {
         "timestamp": "2026-12-21T05:59:35.908682+00:00",
         "liquidity": 15618.03,
         "volume_24h": 25333.64,
@@ -811926,6 +811893,39 @@
         "price_usd": 7.42e-05,
         "buys_24h": 765,
         "sells_24h": 637
+      },
+      {
+        "timestamp": "2026-12-22T23:43:12.976673+00:00",
+        "liquidity": 17361.18,
+        "volume_24h": 52893.1,
+        "vol_liq_ratio": 3.046630470970291,
+        "price_change_6h": 41.41,
+        "safety_score": 9,
+        "price_usd": 6.058e-05,
+        "buys_24h": 873,
+        "sells_24h": 679
+      },
+      {
+        "timestamp": "2026-12-22T23:43:19.653339+00:00",
+        "liquidity": 17361.18,
+        "volume_24h": 52893.1,
+        "vol_liq_ratio": 3.046630470970291,
+        "price_change_6h": 41.41,
+        "safety_score": 9,
+        "price_usd": 6.058e-05,
+        "buys_24h": 873,
+        "sells_24h": 679
+      },
+      {
+        "timestamp": "2026-12-22T23:43:43.847060+00:00",
+        "liquidity": 17361.18,
+        "volume_24h": 52892.69,
+        "vol_liq_ratio": 3.0466068550639993,
+        "price_change_6h": 43.19,
+        "safety_score": 9,
+        "price_usd": 6.058e-05,
+        "buys_24h": 873,
+        "sells_24h": 678
       }
     ],
     "solana:G2uaWvAFA3eAuP6YyMBkJc4uAKwnF4gPrmhQEUZfWt3E": [
@@ -856755,39 +856755,6 @@
     ],
     "solana:6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby": [
       {
-        "timestamp": "2026-12-21T21:30:53.688734+00:00",
-        "liquidity": 33724.42,
-        "volume_24h": 39718.21,
-        "vol_liq_ratio": 1.1777284828026695,
-        "price_change_6h": 16.43,
-        "safety_score": 9,
-        "price_usd": 0.0001426,
-        "buys_24h": 573,
-        "sells_24h": 462
-      },
-      {
-        "timestamp": "2026-12-21T22:41:38.899514+00:00",
-        "liquidity": 36887.39,
-        "volume_24h": 49285.13,
-        "vol_liq_ratio": 1.3360969697232576,
-        "price_change_6h": 36.67,
-        "safety_score": 9,
-        "price_usd": 0.000168,
-        "buys_24h": 656,
-        "sells_24h": 532
-      },
-      {
-        "timestamp": "2026-12-21T23:34:45.865832+00:00",
-        "liquidity": 34633.13,
-        "volume_24h": 50621.14,
-        "vol_liq_ratio": 1.4616391876795427,
-        "price_change_6h": 20.72,
-        "safety_score": 9,
-        "price_usd": 0.0001488,
-        "buys_24h": 675,
-        "sells_24h": 554
-      },
-      {
         "timestamp": "2026-12-22T01:02:48.628506+00:00",
         "liquidity": 34323.06,
         "volume_24h": 53296.57,
@@ -856973,6 +856940,39 @@
         "price_usd": 0.0001731,
         "buys_24h": 3789,
         "sells_24h": 1642
+      },
+      {
+        "timestamp": "2026-12-22T23:43:08.618154+00:00",
+        "liquidity": 39079.19,
+        "volume_24h": 91419.74,
+        "vol_liq_ratio": 2.339345825745109,
+        "price_change_6h": 17.72,
+        "safety_score": 8,
+        "price_usd": 0.0001782,
+        "buys_24h": 3797,
+        "sells_24h": 1620
+      },
+      {
+        "timestamp": "2026-12-22T23:43:52.626154+00:00",
+        "liquidity": 39079.19,
+        "volume_24h": 91376.26,
+        "vol_liq_ratio": 2.3382332131244272,
+        "price_change_6h": 17.29,
+        "safety_score": 8,
+        "price_usd": 0.0001782,
+        "buys_24h": 3797,
+        "sells_24h": 1618
+      },
+      {
+        "timestamp": "2026-12-22T23:43:54.686934+00:00",
+        "liquidity": 39079.19,
+        "volume_24h": 91376.26,
+        "vol_liq_ratio": 2.3382332131244272,
+        "price_change_6h": 17.29,
+        "safety_score": 8,
+        "price_usd": 0.0001782,
+        "buys_24h": 3797,
+        "sells_24h": 1618
       }
     ],
     "solana:HXztfZMzhXkq7JgZYbWWA9WGYuBQ7HCrscZztoPKPijD": [
@@ -860554,17 +860554,6 @@
     ],
     "solana:uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye": [
       {
-        "timestamp": "2026-12-21T05:59:58.438794+00:00",
-        "liquidity": 55433.49,
-        "volume_24h": 32519.46,
-        "vol_liq_ratio": 0.5866392319877388,
-        "price_change_6h": -1.77,
-        "safety_score": 9,
-        "price_usd": 0.0008065,
-        "buys_24h": 23649,
-        "sells_24h": 8071
-      },
-      {
         "timestamp": "2026-12-21T07:17:08.967488+00:00",
         "liquidity": 55192.47,
         "volume_24h": 31709.29,
@@ -860772,6 +860761,17 @@
         "price_usd": 0.001217,
         "buys_24h": 25126,
         "sells_24h": 8580
+      },
+      {
+        "timestamp": "2026-12-22T23:43:06.778349+00:00",
+        "liquidity": 69244.78,
+        "volume_24h": 60388.01,
+        "vol_liq_ratio": 0.872094762955417,
+        "price_change_6h": 16.14,
+        "safety_score": 9,
+        "price_usd": 0.00104,
+        "buys_24h": 24286,
+        "sells_24h": 8314
       }
     ],
     "bsc:0xd5bc8b628a7cbfeaf4edb43c6cc202024fd5f4a8b51863a7b1076522dbd6c362": [
@@ -879035,83 +879035,6 @@
     ],
     "solana:F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n": [
       {
-        "timestamp": "2026-12-21T18:16:06.896029+00:00",
-        "liquidity": 20634.8,
-        "volume_24h": 2428873.0,
-        "vol_liq_ratio": 117.70761044449183,
-        "price_change_6h": -41.07,
-        "safety_score": 9,
-        "price_usd": 8.265e-05,
-        "buys_24h": 35708,
-        "sells_24h": 28648
-      },
-      {
-        "timestamp": "2026-12-21T19:20:29.589180+00:00",
-        "liquidity": 21417.53,
-        "volume_24h": 2266783.48,
-        "vol_liq_ratio": 105.83776373839561,
-        "price_change_6h": -38.12,
-        "safety_score": 9,
-        "price_usd": 8.845e-05,
-        "buys_24h": 31742,
-        "sells_24h": 25519
-      },
-      {
-        "timestamp": "2026-12-22T18:55:42.375331+00:00",
-        "liquidity": 13909.86,
-        "volume_24h": 182204.27,
-        "vol_liq_ratio": 13.098929104965828,
-        "price_change_6h": 84.71,
-        "safety_score": 9,
-        "price_usd": 3.768e-05,
-        "buys_24h": 4015,
-        "sells_24h": 3259
-      },
-      {
-        "timestamp": "2026-12-22T18:55:42.958900+00:00",
-        "liquidity": 13909.86,
-        "volume_24h": 182204.27,
-        "vol_liq_ratio": 13.098929104965828,
-        "price_change_6h": 84.71,
-        "safety_score": 9,
-        "price_usd": 3.768e-05,
-        "buys_24h": 4015,
-        "sells_24h": 3259
-      },
-      {
-        "timestamp": "2026-12-22T18:55:47.289109+00:00",
-        "liquidity": 13909.86,
-        "volume_24h": 182204.27,
-        "vol_liq_ratio": 13.098929104965828,
-        "price_change_6h": 84.71,
-        "safety_score": 9,
-        "price_usd": 3.768e-05,
-        "buys_24h": 4015,
-        "sells_24h": 3259
-      },
-      {
-        "timestamp": "2026-12-22T18:55:49.372104+00:00",
-        "liquidity": 13909.86,
-        "volume_24h": 182204.27,
-        "vol_liq_ratio": 13.098929104965828,
-        "price_change_6h": 84.71,
-        "safety_score": 9,
-        "price_usd": 3.768e-05,
-        "buys_24h": 4015,
-        "sells_24h": 3259
-      },
-      {
-        "timestamp": "2026-12-22T20:51:14.893771+00:00",
-        "liquidity": 15498.41,
-        "volume_24h": 162982.68,
-        "vol_liq_ratio": 10.516090360236953,
-        "price_change_6h": 121.0,
-        "safety_score": 9,
-        "price_usd": 4.452e-05,
-        "buys_24h": 3744,
-        "sells_24h": 3102
-      },
-      {
         "timestamp": "2026-12-22T20:51:22.233403+00:00",
         "liquidity": 15498.41,
         "volume_24h": 162982.68,
@@ -879253,6 +879176,83 @@
         "price_usd": 3.786e-05,
         "buys_24h": 3399,
         "sells_24h": 2813
+      },
+      {
+        "timestamp": "2026-12-22T23:43:17.410265+00:00",
+        "liquidity": 13780.76,
+        "volume_24h": 128978.09,
+        "vol_liq_ratio": 9.359287151071493,
+        "price_change_6h": 19.35,
+        "safety_score": 9,
+        "price_usd": 3.506e-05,
+        "buys_24h": 3180,
+        "sells_24h": 2597
+      },
+      {
+        "timestamp": "2026-12-22T23:43:30.660453+00:00",
+        "liquidity": 13780.76,
+        "volume_24h": 128978.09,
+        "vol_liq_ratio": 9.359287151071493,
+        "price_change_6h": 19.35,
+        "safety_score": 9,
+        "price_usd": 3.506e-05,
+        "buys_24h": 3180,
+        "sells_24h": 2597
+      },
+      {
+        "timestamp": "2026-12-22T23:43:32.695018+00:00",
+        "liquidity": 13780.76,
+        "volume_24h": 128978.09,
+        "vol_liq_ratio": 9.359287151071493,
+        "price_change_6h": 19.35,
+        "safety_score": 9,
+        "price_usd": 3.506e-05,
+        "buys_24h": 3180,
+        "sells_24h": 2597
+      },
+      {
+        "timestamp": "2026-12-22T23:43:37.248190+00:00",
+        "liquidity": 13780.76,
+        "volume_24h": 128978.09,
+        "vol_liq_ratio": 9.359287151071493,
+        "price_change_6h": 19.35,
+        "safety_score": 9,
+        "price_usd": 3.506e-05,
+        "buys_24h": 3180,
+        "sells_24h": 2597
+      },
+      {
+        "timestamp": "2026-12-22T23:43:39.294834+00:00",
+        "liquidity": 13780.76,
+        "volume_24h": 128978.09,
+        "vol_liq_ratio": 9.359287151071493,
+        "price_change_6h": 19.35,
+        "safety_score": 9,
+        "price_usd": 3.506e-05,
+        "buys_24h": 3180,
+        "sells_24h": 2597
+      },
+      {
+        "timestamp": "2026-12-22T23:43:45.885301+00:00",
+        "liquidity": 13780.76,
+        "volume_24h": 128621.84,
+        "vol_liq_ratio": 9.333435891779553,
+        "price_change_6h": 19.35,
+        "safety_score": 9,
+        "price_usd": 3.506e-05,
+        "buys_24h": 3166,
+        "sells_24h": 2593
+      },
+      {
+        "timestamp": "2026-12-22T23:43:48.099654+00:00",
+        "liquidity": 13780.76,
+        "volume_24h": 128621.84,
+        "vol_liq_ratio": 9.333435891779553,
+        "price_change_6h": 19.35,
+        "safety_score": 9,
+        "price_usd": 3.506e-05,
+        "buys_24h": 3166,
+        "sells_24h": 2593
       }
     ],
     "solana:8msrgn24WX2GPP8F3fZaVQDJELK3eRRbJDN4TWpog1QL": [
@@ -882986,6 +882986,17 @@
         "price_usd": 1.647e-06,
         "buys_24h": 216,
         "sells_24h": 191
+      },
+      {
+        "timestamp": "2026-12-22T23:43:50.294277+00:00",
+        "liquidity": 0.0,
+        "volume_24h": 12860.93,
+        "vol_liq_ratio": 0,
+        "price_change_6h": -3.69,
+        "safety_score": 6,
+        "price_usd": 1.647e-06,
+        "buys_24h": 216,
+        "sells_24h": 191
       }
     ],
     "solana:AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58": [
@@ -883067,6 +883078,17 @@
         "price_usd": 8.262e-05,
         "buys_24h": 91852,
         "sells_24h": 55703
+      },
+      {
+        "timestamp": "2026-12-22T23:43:41.494114+00:00",
+        "liquidity": 43168.0,
+        "volume_24h": 2173537.37,
+        "vol_liq_ratio": 50.350661832839144,
+        "price_change_6h": -88.46,
+        "safety_score": 9,
+        "price_usd": 8.623e-05,
+        "buys_24h": 90381,
+        "sells_24h": 56246
       }
     ],
     "solana:Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK": [
@@ -883091,6 +883113,17 @@
         "price_usd": 0.0001319,
         "buys_24h": 8342,
         "sells_24h": 7277
+      },
+      {
+        "timestamp": "2026-12-22T23:43:21.702297+00:00",
+        "liquidity": 24935.76,
+        "volume_24h": 774092.2,
+        "vol_liq_ratio": 31.043457267795326,
+        "price_change_6h": 425.0,
+        "safety_score": 9,
+        "price_usd": 0.0001332,
+        "buys_24h": 9168,
+        "sells_24h": 7892
       }
     ],
     "solana:3AGYKuU2uyCsgSVhz1pWXFLGGCHwp5RhyeCFR4up6tBy": [
@@ -883115,6 +883148,17 @@
         "price_usd": 1.736e-06,
         "buys_24h": 1036,
         "sells_24h": 726
+      },
+      {
+        "timestamp": "2026-12-22T23:43:24.015383+00:00",
+        "liquidity": 1668.7,
+        "volume_24h": 19662.61,
+        "vol_liq_ratio": 11.783190507580752,
+        "price_change_6h": -92.88,
+        "safety_score": 9,
+        "price_usd": 1.745e-06,
+        "buys_24h": 1038,
+        "sells_24h": 729
       }
     ],
     "solana:AxArJLhCnUM5oUkTPTf1dZa3iUKYaGk6ZvfosizSKkTp": [
@@ -883139,6 +883183,17 @@
         "price_usd": 3.511e-06,
         "buys_24h": 11157,
         "sells_24h": 10544
+      },
+      {
+        "timestamp": "2026-12-22T23:43:26.252866+00:00",
+        "liquidity": 2832.39,
+        "volume_24h": 700045.02,
+        "vol_liq_ratio": 247.15700168409012,
+        "price_change_6h": -87.89,
+        "safety_score": 9,
+        "price_usd": 3.023e-06,
+        "buys_24h": 11165,
+        "sells_24h": 10559
       }
     ],
     "solana:CgC5qQa6WiMzbANHUNjKk3qDj6yU9gTt8GEMB5h8Lf6D": [
@@ -883163,6 +883218,17 @@
         "price_usd": 1.635e-05,
         "buys_24h": 402,
         "sells_24h": 323
+      },
+      {
+        "timestamp": "2026-12-22T23:43:28.497703+00:00",
+        "liquidity": 0.0,
+        "volume_24h": 41251.62,
+        "vol_liq_ratio": 0,
+        "price_change_6h": 18.89,
+        "safety_score": 8,
+        "price_usd": 1.619e-05,
+        "buys_24h": 412,
+        "sells_24h": 329
       }
     ],
     "solana:7J45bCFLj52YetKk3VYtXjeGCMP6CSAAbXWL1cTnwbuw": [
@@ -883187,6 +883253,17 @@
         "price_usd": 1.754e-06,
         "buys_24h": 402,
         "sells_24h": 323
+      },
+      {
+        "timestamp": "2026-12-22T23:43:34.896941+00:00",
+        "liquidity": 0.0,
+        "volume_24h": 22658.72,
+        "vol_liq_ratio": 0,
+        "price_change_6h": 5.76,
+        "safety_score": 8,
+        "price_usd": 1.772e-06,
+        "buys_24h": 402,
+        "sells_24h": 324
       }
     ],
     "ethereum:0xea9b7ae21b500f43d77d177ab355db21380608d9ddd62ee870b82a46bd3c943f": [
@@ -883200,6 +883277,17 @@
         "price_usd": 8.795e-05,
         "buys_24h": 216,
         "sells_24h": 145
+      },
+      {
+        "timestamp": "2026-12-22T23:43:04.489841+00:00",
+        "liquidity": 20129.63,
+        "volume_24h": 231394.09,
+        "vol_liq_ratio": 11.49519837175348,
+        "price_change_6h": 11696.0,
+        "safety_score": 9,
+        "price_usd": 0.0001455,
+        "buys_24h": 250,
+        "sells_24h": 157
       }
     ],
     "solana:AWCrZgZfdbTztU6EjKWJGAEq34uhQFrT5HRZuYZWoaEq": [
@@ -883226,10 +883314,73 @@
         "price_usd": 1.181e-06,
         "buys_24h": 2750,
         "sells_24h": 3108
+      },
+      {
+        "timestamp": "2026-12-22T23:43:10.802804+00:00",
+        "liquidity": 1246.95,
+        "volume_24h": 426665.16,
+        "vol_liq_ratio": 342.16701551786355,
+        "price_change_6h": -98.28,
+        "safety_score": 9,
+        "price_usd": 1.181e-06,
+        "buys_24h": 2750,
+        "sells_24h": 3110
+      }
+    ],
+    "solana:EYg7VMugRXtg4LA4Ho6i2MKCJjJJWyok6EMLMSz4R1yN": [
+      {
+        "timestamp": "2026-12-22T23:43:01.193825+00:00",
+        "liquidity": 0.0,
+        "volume_24h": 45951.8,
+        "vol_liq_ratio": 0,
+        "price_change_6h": 1.87,
+        "safety_score": 8,
+        "price_usd": 1.241e-05,
+        "buys_24h": 692,
+        "sells_24h": 421
+      }
+    ],
+    "solana:6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy": [
+      {
+        "timestamp": "2026-12-22T23:43:02.085503+00:00",
+        "liquidity": 32689.85,
+        "volume_24h": 534750.28,
+        "vol_liq_ratio": 16.35829714727966,
+        "price_change_6h": 760.0,
+        "safety_score": 8,
+        "price_usd": 0.0002287,
+        "buys_24h": 2105,
+        "sells_24h": 1475
+      }
+    ],
+    "solana:7YVZqA9C3Jw3QuKRPXMFQmHvMxfEmMHL5Um5HTcuVumL": [
+      {
+        "timestamp": "2026-12-22T23:43:04.184216+00:00",
+        "liquidity": 13220.68,
+        "volume_24h": 166239.93,
+        "vol_liq_ratio": 12.574234456926572,
+        "price_change_6h": 82.65,
+        "safety_score": 9,
+        "price_usd": 4.207e-05,
+        "buys_24h": 3172,
+        "sells_24h": 2490
+      }
+    ],
+    "solana:H7bieN1ixGwJKQgr7C4brsTerrdU8RDdjpyoqLguhsMP": [
+      {
+        "timestamp": "2026-12-22T23:43:06.399880+00:00",
+        "liquidity": 9195.01,
+        "volume_24h": 9752.77,
+        "vol_liq_ratio": 1.0606589878640698,
+        "price_change_6h": -3.26,
+        "safety_score": 9,
+        "price_usd": 2.466e-05,
+        "buys_24h": 167,
+        "sells_24h": 174
       }
     ]
   },
-  "last_scan": "2026-12-22T22:19:36.378292+00:00",
+  "last_scan": "2026-12-22T23:44:27.571714+00:00",
   "narrative_history": {
     "\ud83c\udfb2 Uncategorized": [
       "2026-11-23",

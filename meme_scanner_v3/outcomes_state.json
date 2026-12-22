@@ -90750,6 +90750,13 @@
           "volume_24h": 1077393.12,
           "captured_at": "2026-12-22T18:57:04.901143+00:00",
           "hours_elapsed": 1.3
+        },
+        "price_6h": {
+          "price": 1.5e-06,
+          "liquidity": 1652.92,
+          "volume_24h": 1419699.04,
+          "captured_at": "2026-12-22T23:44:28.339766+00:00",
+          "hours_elapsed": 6.1
         }
       },
       "outcome_label": null,
@@ -90773,6 +90780,19 @@
           "hours_elapsed": 1.5
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy": {
+      "chain": "solana",
+      "pair_address": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
+      "symbol": "ZSHIB",
+      "tier": "T1",
+      "detection_time": "2026-12-22T23:44:10.232430+00:00",
+      "detection_price": 0.0002287,
+      "detection_liq": 32689.85,
+      "peak_price": 0.0002287,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
