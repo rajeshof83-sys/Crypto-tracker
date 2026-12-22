@@ -90140,7 +90140,7 @@
       "detection_time": "2026-12-15T11:14:24.382926+00:00",
       "detection_price": 0.0004829,
       "detection_liq": 49937.84,
-      "peak_price": 0.0004829,
+      "peak_price": 0.0009732,
       "captures": {
         "price_1h": {
           "price": 0.0003483,
@@ -90162,10 +90162,17 @@
           "volume_24h": 342407.56,
           "captured_at": "2026-12-16T11:51:30.643658+00:00",
           "hours_elapsed": 24.6
+        },
+        "price_7d": {
+          "price": 0.0009732,
+          "liquidity": 64261.08,
+          "volume_24h": 322909.98,
+          "captured_at": "2026-12-22T12:54:41.697083+00:00",
+          "hours_elapsed": 169.7
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "winner",
+      "completed": true
     },
     "bsc:0xD2FFfd0D71A14F4294A7AEfCF9Fd5649628Bb8e9": {
       "chain": "bsc",
