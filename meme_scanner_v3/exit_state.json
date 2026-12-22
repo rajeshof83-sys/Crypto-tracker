@@ -58717,13 +58717,18 @@
     },
     "solana:FFjG18ERpbsuimpSpsiuYAdyX1gSbnudwvkQq61j1GAf": {
       "peak_liq": 0.0,
-      "peak_vol": 12860.74,
+      "peak_vol": 12860.93,
       "peak_safety": 7
     },
     "solana:AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58": {
       "peak_liq": 51165.79,
-      "peak_vol": 1075659.59,
+      "peak_vol": 1419570.11,
       "peak_safety": 9
+    },
+    "solana:2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": {
+      "peak_liq": 106162.93,
+      "peak_vol": 2626217.97,
+      "peak_safety": 10
     }
   },
   "consecutive_negative": {
@@ -70184,7 +70189,7 @@
     "solana:AK2UkWczqSB7RRZnJ5cXGMQJAJMHUgGQQmSPbtjqUabY": 0,
     "bsc:0x8791faee4fCdb72b6B6A743B792FE8573F5bEa40": 0,
     "solana:83t468bYZMythDQeBMnzF9nkSJELFyH7P4o24pUqBxAj": 1,
-    "solana:uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye": 1,
+    "solana:uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye": 0,
     "solana:Fwp2NqcjVWCA86mXXZwtCCAN2G3RgW25SQcGf7wedjRi": 3,
     "solana:57JWMxDJAFpGv98cvffhLopkqA8HzEf3QFk7fPc6eLSo": 1,
     "solana:HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E": 2,
@@ -70438,7 +70443,7 @@
     "solana:DckxsvzbRf9a1AEWBQ2yBUT24mivSpKeqxSeZPJJRaHw": 6,
     "solana:AWBBg8BpXKC6mhQWqc9oen5yccYeZJuFgC67Vpveq1fu": 3,
     "solana:BSoqTMpgkZMGe98wYSRx6jzoLjUP5Lbbo9ePh7HMYdpa": 20,
-    "solana:H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt": 1,
+    "solana:H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt": 2,
     "bsc:0x32EAe40A5A62B1C360EB8b5A3D87d68ED6649B6d": 0,
     "solana:8NN5gZTdtkvkqJPaUpa6m1qSo561iR1pErkyE9GuxTbV": 3,
     "solana:HVR741n6JTE5Pfzqs7kZjStmehENzxjBSNxQN564XuM3": 4,
@@ -70468,10 +70473,11 @@
     "solana:4ztyVjJ88ZK6g96zsTMPrAbkGCZEchX4DxrHeeJzxG16": 2,
     "solana:Cw2sgBz65t8tsfNGPyfDQY6NbxSyLwbimoBQvm5yypEW": 1,
     "solana:AEcunxXhewMwezmqJPrFaa4nPWV2j5y4BVBA3DPHaT1L": 0,
-    "solana:VVTu8fEJDT4LZs1ufhGXwLkHcbJdzdb1qtc83azcr6X": 1,
+    "solana:VVTu8fEJDT4LZs1ufhGXwLkHcbJdzdb1qtc83azcr6X": 2,
     "solana:4J9RZaTKHaCwQiv26gbxjV5USRWCrGNer9bkKWUPDQNL": 0,
-    "solana:FFjG18ERpbsuimpSpsiuYAdyX1gSbnudwvkQq61j1GAf": 1,
-    "solana:AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58": 0
+    "solana:FFjG18ERpbsuimpSpsiuYAdyX1gSbnudwvkQq61j1GAf": 2,
+    "solana:AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58": 1,
+    "solana:2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1
   },
   "exit_alerts_sent": {}
 }
