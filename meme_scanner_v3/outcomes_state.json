@@ -90925,6 +90925,13 @@
           "volume_24h": 545163.58,
           "captured_at": "2026-12-23T17:29:50.847271+00:00",
           "hours_elapsed": 1.5
+        },
+        "price_6h": {
+          "price": 1.254e-06,
+          "liquidity": 1378.37,
+          "volume_24h": 831071.35,
+          "captured_at": "2026-12-23T23:24:50.850157+00:00",
+          "hours_elapsed": 7.4
         }
       },
       "outcome_label": null,
@@ -90946,6 +90953,13 @@
           "volume_24h": 1114182.79,
           "captured_at": "2026-12-23T17:29:50.847271+00:00",
           "hours_elapsed": 1.5
+        },
+        "price_6h": {
+          "price": 0.0002622,
+          "liquidity": 38704.94,
+          "volume_24h": 907854.53,
+          "captured_at": "2026-12-23T23:24:50.850157+00:00",
+          "hours_elapsed": 7.4
         }
       },
       "outcome_label": null,
@@ -90990,6 +91004,19 @@
           "hours_elapsed": 1.0
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf": {
+      "chain": "solana",
+      "pair_address": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
+      "symbol": "RYOSHI ",
+      "tier": "T1",
+      "detection_time": "2026-12-23T23:24:37.358431+00:00",
+      "detection_price": 0.0001117,
+      "detection_liq": 24009.29,
+      "peak_price": 0.0001117,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
