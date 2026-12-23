@@ -90883,6 +90883,13 @@
           "volume_24h": 693342.93,
           "captured_at": "2026-12-23T12:35:12.979308+00:00",
           "hours_elapsed": 1.9
+        },
+        "price_6h": {
+          "price": 1.258e-06,
+          "liquidity": 1354.73,
+          "volume_24h": 693404.79,
+          "captured_at": "2026-12-23T17:29:50.847271+00:00",
+          "hours_elapsed": 6.8
         }
       },
       "outcome_label": null,
@@ -90897,7 +90904,15 @@
       "detection_price": 0.0003157,
       "detection_liq": 36101.29,
       "peak_price": 0.0003157,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 0.0003046,
+          "liquidity": 35885.44,
+          "volume_24h": 545163.58,
+          "captured_at": "2026-12-23T17:29:50.847271+00:00",
+          "hours_elapsed": 1.5
+        }
+      },
       "outcome_label": null,
       "completed": false
     },
@@ -90909,7 +90924,28 @@
       "detection_time": "2026-12-23T16:02:22.415936+00:00",
       "detection_price": 0.000306,
       "detection_liq": 40861.95,
-      "peak_price": 0.000306,
+      "peak_price": 0.0003463,
+      "captures": {
+        "price_1h": {
+          "price": 0.0003463,
+          "liquidity": 43831.12,
+          "volume_24h": 1114182.79,
+          "captured_at": "2026-12-23T17:29:50.847271+00:00",
+          "hours_elapsed": 1.5
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:BVxQndQhSnm7GNaDPVJAaWSFCD7gSNZZtUtWJNTpkmnN": {
+      "chain": "solana",
+      "pair_address": "BVxQndQhSnm7GNaDPVJAaWSFCD7gSNZZtUtWJNTpkmnN",
+      "symbol": "ICEFROG",
+      "tier": "T2",
+      "detection_time": "2026-12-23T17:29:34.284336+00:00",
+      "detection_price": 0.0001181,
+      "detection_liq": 21331.07,
+      "peak_price": 0.0001181,
       "captures": {},
       "outcome_label": null,
       "completed": false
