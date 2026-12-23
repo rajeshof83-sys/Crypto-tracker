@@ -90743,10 +90743,17 @@
           "volume_24h": 2349697.32,
           "captured_at": "2026-12-22T16:15:43.799645+00:00",
           "hours_elapsed": 6.9
+        },
+        "price_24h": {
+          "price": 1.408e-06,
+          "liquidity": 1635.37,
+          "volume_24h": 1136658.64,
+          "captured_at": "2026-12-23T10:42:44.761672+00:00",
+          "hours_elapsed": 25.3
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58": {
       "chain": "solana",
@@ -90850,6 +90857,19 @@
           "hours_elapsed": 1.1
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:2QvJEMxwDaTLyVP6J4uasriMxT2zJHi4mXqdTMcgJX5c": {
+      "chain": "solana",
+      "pair_address": "2QvJEMxwDaTLyVP6J4uasriMxT2zJHi4mXqdTMcgJX5c",
+      "symbol": "BTCC",
+      "tier": "T1",
+      "detection_time": "2026-12-23T10:42:29.964872+00:00",
+      "detection_price": 0.0002494,
+      "detection_liq": 32502.76,
+      "peak_price": 0.0002494,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
