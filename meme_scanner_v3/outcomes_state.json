@@ -90952,7 +90952,28 @@
       "detection_time": "2026-12-23T17:29:34.284336+00:00",
       "detection_price": 0.0001181,
       "detection_liq": 21331.07,
-      "peak_price": 0.0001181,
+      "peak_price": 0.0001294,
+      "captures": {
+        "price_1h": {
+          "price": 0.0001294,
+          "liquidity": 22514.81,
+          "volume_24h": 115960.96,
+          "captured_at": "2026-12-23T19:50:57.008910+00:00",
+          "hours_elapsed": 2.4
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA": {
+      "chain": "solana",
+      "pair_address": "Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA",
+      "symbol": "20267",
+      "tier": "T1",
+      "detection_time": "2026-12-23T19:50:41.866925+00:00",
+      "detection_price": 0.0003001,
+      "detection_liq": 39257.88,
+      "peak_price": 0.0003001,
       "captures": {},
       "outcome_label": null,
       "completed": false
