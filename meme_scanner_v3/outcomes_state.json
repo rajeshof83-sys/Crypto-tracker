@@ -90246,10 +90246,17 @@
           "volume_24h": 371549.18,
           "captured_at": "2026-12-17T02:25:59.416060+00:00",
           "hours_elapsed": 25.2
+        },
+        "price_7d": {
+          "price": 4.588e-06,
+          "liquidity": 3589.73,
+          "volume_24h": 3159.31,
+          "captured_at": "2026-12-23T01:25:00.746869+00:00",
+          "hours_elapsed": 168.2
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby": {
       "chain": "solana",
@@ -90792,7 +90799,15 @@
       "detection_price": 0.0002287,
       "detection_liq": 32689.85,
       "peak_price": 0.0002287,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 0.0001811,
+          "liquidity": 28681.11,
+          "volume_24h": 583320.72,
+          "captured_at": "2026-12-23T01:25:00.746869+00:00",
+          "hours_elapsed": 1.7
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
