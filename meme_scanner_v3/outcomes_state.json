@@ -90288,10 +90288,17 @@
           "volume_24h": 175142.71,
           "captured_at": "2026-12-17T05:08:00.901884+00:00",
           "hours_elapsed": 24.3
+        },
+        "price_7d": {
+          "price": 0.0001596,
+          "liquidity": 36295.66,
+          "volume_24h": 79655.58,
+          "captured_at": "2026-12-23T05:20:03.999063+00:00",
+          "hours_elapsed": 168.5
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:85eEPG4CQ2oCpYZo1YkwgxFUYPnyADMvrwgEQmzbi5NC": {
       "chain": "solana",
@@ -90785,6 +90792,13 @@
           "volume_24h": 706290.54,
           "captured_at": "2026-12-22T22:19:37.356469+00:00",
           "hours_elapsed": 1.5
+        },
+        "price_6h": {
+          "price": 0.0001245,
+          "liquidity": 24745.42,
+          "volume_24h": 1400407.13,
+          "captured_at": "2026-12-23T05:20:03.999063+00:00",
+          "hours_elapsed": 8.5
         }
       },
       "outcome_label": null,
@@ -90808,6 +90822,19 @@
           "hours_elapsed": 1.7
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:H7bieN1ixGwJKQgr7C4brsTerrdU8RDdjpyoqLguhsMP": {
+      "chain": "solana",
+      "pair_address": "H7bieN1ixGwJKQgr7C4brsTerrdU8RDdjpyoqLguhsMP",
+      "symbol": "Wifmas",
+      "tier": "T2",
+      "detection_time": "2026-12-23T05:19:50.045193+00:00",
+      "detection_price": 6.667e-05,
+      "detection_liq": 15688.45,
+      "peak_price": 6.667e-05,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
