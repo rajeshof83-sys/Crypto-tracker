@@ -91163,7 +91163,15 @@
       "detection_price": 0.0002038,
       "detection_liq": 30712.09,
       "peak_price": 0.0002038,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 0.0001097,
+          "liquidity": 22904.51,
+          "volume_24h": 564001.51,
+          "captured_at": "2026-12-24T22:14:06.273176+00:00",
+          "hours_elapsed": 1.5
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
