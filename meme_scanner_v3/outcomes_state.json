@@ -91106,7 +91106,7 @@
       "detection_time": "2026-12-24T11:51:05.434857+00:00",
       "detection_price": 0.000133,
       "detection_liq": 32064.67,
-      "peak_price": 0.0001366,
+      "peak_price": 0.0003852,
       "captures": {
         "price_1h": {
           "price": 0.0001366,
@@ -91114,8 +91114,28 @@
           "volume_24h": 577982.95,
           "captured_at": "2026-12-24T13:29:16.704235+00:00",
           "hours_elapsed": 1.6
+        },
+        "price_6h": {
+          "price": 0.0003852,
+          "liquidity": 57272.35,
+          "volume_24h": 945135.06,
+          "captured_at": "2026-12-24T19:07:47.904881+00:00",
+          "hours_elapsed": 7.3
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "bsc:0x8374FC2b6e182BEa715d4Af2764D965dd7E9cAD1": {
+      "chain": "bsc",
+      "pair_address": "0x8374FC2b6e182BEa715d4Af2764D965dd7E9cAD1",
+      "symbol": "PQA",
+      "tier": "T1",
+      "detection_time": "2026-12-24T19:07:36.479620+00:00",
+      "detection_price": 6.413e-05,
+      "detection_liq": 20263.72,
+      "peak_price": 6.413e-05,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
