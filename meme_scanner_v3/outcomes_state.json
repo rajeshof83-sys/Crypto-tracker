@@ -90925,10 +90925,17 @@
           "volume_24h": 693404.79,
           "captured_at": "2026-12-23T17:29:50.847271+00:00",
           "hours_elapsed": 6.8
+        },
+        "price_24h": {
+          "price": 1.276e-06,
+          "liquidity": 1376.49,
+          "volume_24h": 207.61,
+          "captured_at": "2026-12-24T11:51:16.224164+00:00",
+          "hours_elapsed": 25.1
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:2f8oMNzs6497PdBJCBmiMcLyWBuv4HdXrSWgQNZNHssy": {
       "chain": "solana",
@@ -91067,6 +91074,19 @@
           "hours_elapsed": 6.1
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF": {
+      "chain": "solana",
+      "pair_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+      "symbol": "ZECT",
+      "tier": "T1",
+      "detection_time": "2026-12-24T11:51:05.434857+00:00",
+      "detection_price": 0.000133,
+      "detection_liq": 32064.67,
+      "peak_price": 0.000133,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
