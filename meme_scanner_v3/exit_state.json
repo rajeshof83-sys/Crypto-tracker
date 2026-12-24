@@ -58423,7 +58423,7 @@
     "solana:7hcZUWh3PfyujWi4oiVx3sJ6anJBC2WxLrj2BMVMhRm1": {
       "peak_liq": 0.0,
       "peak_vol": 0.0,
-      "peak_safety": 6
+      "peak_safety": 7
     },
     "solana:6ipSysvprRVvyAcHUcQc5aeXioBUen9DWivSUx3UfkCS": {
       "peak_liq": 519620.15,
@@ -58832,7 +58832,7 @@
     },
     "solana:iZn84H8FCyTs1AiF8ujUJfZkFCBNm68zy62tkRQuNKa": {
       "peak_liq": 10248.68,
-      "peak_vol": 5483.62,
+      "peak_vol": 6229.61,
       "peak_safety": 9
     },
     "solana:2f8oMNzs6497PdBJCBmiMcLyWBuv4HdXrSWgQNZNHssy": {
@@ -58852,7 +58852,7 @@
     },
     "solana:BVxQndQhSnm7GNaDPVJAaWSFCD7gSNZZtUtWJNTpkmnN": {
       "peak_liq": 21331.07,
-      "peak_vol": 139226.91,
+      "peak_vol": 139279.3,
       "peak_safety": 9
     },
     "solana:7WBocn9SWEULcMvJbLFGdnprcWBdnRhJpVjjxa5jgrtz": {
@@ -58887,23 +58887,28 @@
     },
     "solana:Fk56jfsWWSTWuxpbdBC6aWgjdKaSAC4EMhTTPkFoeURu": {
       "peak_liq": 20903.14,
-      "peak_vol": 291707.66,
+      "peak_vol": 304822.4,
       "peak_safety": 9
     },
     "solana:6A9CsGGYhmrvJVdC3uffUjRh9Ux2Xpvg19J7HNQqb3Kp": {
       "peak_liq": 1498.94,
-      "peak_vol": 12183.96,
+      "peak_vol": 12185.09,
       "peak_safety": 8
     },
     "solana:8hh5x6zdkkRAmNBug9etzJHVqgtcmR7T53ckox9Pz1tA": {
       "peak_liq": 2146.42,
-      "peak_vol": 261791.74,
+      "peak_vol": 261832.01,
       "peak_safety": 9
     },
     "solana:C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf": {
       "peak_liq": 24009.29,
       "peak_vol": 267202.16,
       "peak_safety": 8
+    },
+    "solana:97R4WGqDFFjxMm14gF9U4VdfWKtucx3QyyZgV4jZJ3FA": {
+      "peak_liq": 455.59,
+      "peak_vol": 458.85,
+      "peak_safety": 6
     }
   },
   "consecutive_negative": {
@@ -70364,7 +70369,7 @@
     "solana:AK2UkWczqSB7RRZnJ5cXGMQJAJMHUgGQQmSPbtjqUabY": 0,
     "bsc:0x8791faee4fCdb72b6B6A743B792FE8573F5bEa40": 0,
     "solana:83t468bYZMythDQeBMnzF9nkSJELFyH7P4o24pUqBxAj": 1,
-    "solana:uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye": 3,
+    "solana:uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye": 4,
     "solana:Fwp2NqcjVWCA86mXXZwtCCAN2G3RgW25SQcGf7wedjRi": 0,
     "solana:57JWMxDJAFpGv98cvffhLopkqA8HzEf3QFk7fPc6eLSo": 1,
     "solana:HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E": 2,
@@ -70540,7 +70545,7 @@
     "solana:QatvwvVKNzXwmJFJskWmpAUQKnp5LAj553zZ9oPdPLA": 4,
     "bsc:0xD64a65BC2d478Aa8230EC4C1d1b7633557661C2a": 0,
     "solana:GRjX7f3pjGYkKdtK74MaxfAx7bURUFk5iKe3QoJRMGGd": 5,
-    "solana:8MDKZJHMRtPwA5u1WfSkKpfquw7gVoZW4CWYECdZQeNb": 1,
+    "solana:8MDKZJHMRtPwA5u1WfSkKpfquw7gVoZW4CWYECdZQeNb": 2,
     "solana:3vKbofw3LnsMkcapzNaSccxbcDRNuQWrC3jBrtkBa5nY": 0,
     "solana:7P6GHf6QqtkiJPyGmJdv5wMtA8ecHepdg9ug9MhmxfBY": 7,
     "solana:6GXCdSbVRL8tAT2zYrhtFfWduvXPFsmmN5VDG5zVizXR": 1,
@@ -70567,8 +70572,8 @@
     "solana:DSTSmaEcXMNB5ogQXyez2JptTvHX1pdifgQGstbFTYb": 0,
     "solana:4jneDFnFDHGHPm1VimA1LGmKrdF6LJmow6WjW9Wm9yvv": 0,
     "solana:CC2bdCXEUip8u4REngmjX9q99SjxeUF6F7uDHAATxS7U": 0,
-    "solana:AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od": 2,
-    "solana:FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw": 1,
+    "solana:AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od": 0,
+    "solana:FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw": 0,
     "solana:6W2rCGgHgS9XDFP6p3UWcjk2Q5zvceysvJj8kq9keEi2": 3,
     "solana:DmXxPzkQtxTx2k9KQiusw9966m1sfDXbuiBRfUasG4od": 4,
     "solana:Dy4UnEmv5cs2MLooz4VoFpj1RwT1Hi7ekWXHwVxXvNp6": 2,
@@ -70598,7 +70603,7 @@
     "solana:5n9KNcd8X8jRF4BigQXT42zDAtSJSgjbU4Srw684KPox": 3,
     "solana:3JSSyNKNi6Gyrw6sP4eAPmz6SorDL16UMmD1aS1zktAe": 2,
     "bsc:0xdF11d86850bB3E3B578b2996B536c196a685DF7F": 1,
-    "solana:F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n": 13,
+    "solana:F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n": 0,
     "solana:D5M7A6GWUoa3yffsEH5dSiquyojEfGFjN6P7Jax63EZ3": 1,
     "solana:BWkTak4e57mvedEtdjfmgGvaqPqZMvZ45N35pCXjZdty": 0,
     "solana:7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg": 0,
@@ -70673,21 +70678,22 @@
     "solana:7cyefZUUPJRhsfu45oqwb9w8B7dzHwPPs2WJZnDpm3ns": 0,
     "solana:2QvJEMxwDaTLyVP6J4uasriMxT2zJHi4mXqdTMcgJX5c": 4,
     "bsc:0x83cBEfe7188171C37db5E87255B753c1E909e282": 4,
-    "solana:iZn84H8FCyTs1AiF8ujUJfZkFCBNm68zy62tkRQuNKa": 2,
+    "solana:iZn84H8FCyTs1AiF8ujUJfZkFCBNm68zy62tkRQuNKa": 0,
     "solana:2f8oMNzs6497PdBJCBmiMcLyWBuv4HdXrSWgQNZNHssy": 4,
     "solana:AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd": 0,
     "solana:E8hb42XqQLcQSQgHLfLmZUi4MtEkFmMrbEL6tRf9aRvz": 5,
-    "solana:BVxQndQhSnm7GNaDPVJAaWSFCD7gSNZZtUtWJNTpkmnN": 4,
+    "solana:BVxQndQhSnm7GNaDPVJAaWSFCD7gSNZZtUtWJNTpkmnN": 5,
     "solana:7WBocn9SWEULcMvJbLFGdnprcWBdnRhJpVjjxa5jgrtz": 4,
     "solana:7wqKtk5EXDjkMeHMV2BxiMvki4HDFf8Rt34ebUW251jh": 0,
     "solana:CHfo8FYvbfKFuxugs3BQqJrfCusStZADWJzktXg2rcUp": 0,
     "solana:QzxdKdhg11h6fvFpQLm4qmhoTYhuJfooV41AzNeYt3Q": 5,
-    "solana:Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA": 0,
-    "solana:BAEWVkdCwztvcjVWbhLEVGR4Rcmb71rJ7knv7QkcNdTC": 0,
-    "solana:Fk56jfsWWSTWuxpbdBC6aWgjdKaSAC4EMhTTPkFoeURu": 3,
-    "solana:6A9CsGGYhmrvJVdC3uffUjRh9Ux2Xpvg19J7HNQqb3Kp": 2,
-    "solana:8hh5x6zdkkRAmNBug9etzJHVqgtcmR7T53ckox9Pz1tA": 2,
-    "solana:C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf": 1
+    "solana:Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA": 1,
+    "solana:BAEWVkdCwztvcjVWbhLEVGR4Rcmb71rJ7knv7QkcNdTC": 1,
+    "solana:Fk56jfsWWSTWuxpbdBC6aWgjdKaSAC4EMhTTPkFoeURu": 4,
+    "solana:6A9CsGGYhmrvJVdC3uffUjRh9Ux2Xpvg19J7HNQqb3Kp": 3,
+    "solana:8hh5x6zdkkRAmNBug9etzJHVqgtcmR7T53ckox9Pz1tA": 3,
+    "solana:C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf": 2,
+    "solana:97R4WGqDFFjxMm14gF9U4VdfWKtucx3QyyZgV4jZJ3FA": 0
   },
   "exit_alerts_sent": {}
 }
