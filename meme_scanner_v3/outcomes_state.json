@@ -91141,7 +91141,28 @@
       "detection_time": "2026-12-24T19:07:36.479620+00:00",
       "detection_price": 6.413e-05,
       "detection_liq": 20263.72,
-      "peak_price": 6.413e-05,
+      "peak_price": 9.584e-05,
+      "captures": {
+        "price_1h": {
+          "price": 9.584e-05,
+          "liquidity": 24545.17,
+          "volume_24h": 397025.59,
+          "captured_at": "2026-12-24T20:47:13.395829+00:00",
+          "hours_elapsed": 1.7
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:7MzxhgG1t8Ecfkzkezk2ydkTMmQBeUKedx1GjUYZcFrJ": {
+      "chain": "solana",
+      "pair_address": "7MzxhgG1t8Ecfkzkezk2ydkTMmQBeUKedx1GjUYZcFrJ",
+      "symbol": "Ultron",
+      "tier": "T1",
+      "detection_time": "2026-12-24T20:47:03.295936+00:00",
+      "detection_price": 0.0002038,
+      "detection_liq": 30712.09,
+      "peak_price": 0.0002038,
       "captures": {},
       "outcome_label": null,
       "completed": false
