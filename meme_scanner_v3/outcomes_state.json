@@ -91170,6 +91170,13 @@
           "volume_24h": 516193.78,
           "captured_at": "2026-12-25T02:48:31.729783+00:00",
           "hours_elapsed": 7.7
+        },
+        "price_24h": {
+          "price": 6.225e-05,
+          "liquidity": 20310.4,
+          "volume_24h": 312921.58,
+          "captured_at": "2026-12-25T19:38:51.314649+00:00",
+          "hours_elapsed": 24.5
         }
       },
       "outcome_label": null,
@@ -91212,6 +91219,27 @@
       "detection_price": 0.0001892,
       "detection_liq": 29380.89,
       "peak_price": 0.0001892,
+      "captures": {
+        "price_1h": {
+          "price": 0.000101,
+          "liquidity": 21643.14,
+          "volume_24h": 839876.16,
+          "captured_at": "2026-12-25T19:38:51.314649+00:00",
+          "hours_elapsed": 2.7
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:8AQGNc6kWFnBGTG4FSgrrwL5UitKeBoc4AHKBVvyZuyR": {
+      "chain": "solana",
+      "pair_address": "8AQGNc6kWFnBGTG4FSgrrwL5UitKeBoc4AHKBVvyZuyR",
+      "symbol": "wobbles",
+      "tier": "T1",
+      "detection_time": "2026-12-25T19:38:42.155409+00:00",
+      "detection_price": 0.0003103,
+      "detection_liq": 36788.01,
+      "peak_price": 0.0003103,
       "captures": {},
       "outcome_label": null,
       "completed": false
