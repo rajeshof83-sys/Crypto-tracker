@@ -91239,7 +91239,28 @@
       "detection_time": "2026-12-25T19:38:42.155409+00:00",
       "detection_price": 0.0003103,
       "detection_liq": 36788.01,
-      "peak_price": 0.0003103,
+      "peak_price": 0.0003435,
+      "captures": {
+        "price_1h": {
+          "price": 0.0003435,
+          "liquidity": 39490.62,
+          "volume_24h": 849950.05,
+          "captured_at": "2026-12-25T20:45:48.049124+00:00",
+          "hours_elapsed": 1.1
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:5mJramtitHE1mRUVmUhXsdqAuvMQ6JWfNsPq4nw8Npya": {
+      "chain": "solana",
+      "pair_address": "5mJramtitHE1mRUVmUhXsdqAuvMQ6JWfNsPq4nw8Npya",
+      "symbol": "DOGEHELP",
+      "tier": "T1",
+      "detection_time": "2026-12-25T20:45:34.200427+00:00",
+      "detection_price": 0.0001998,
+      "detection_liq": 29053.42,
+      "peak_price": 0.0001998,
       "captures": {},
       "outcome_label": null,
       "completed": false
