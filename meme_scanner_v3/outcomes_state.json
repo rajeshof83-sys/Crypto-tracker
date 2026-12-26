@@ -91282,10 +91282,17 @@
           "volume_24h": 1234044.6,
           "captured_at": "2026-12-26T02:40:45.432481+00:00",
           "hours_elapsed": 7.0
+        },
+        "price_24h": {
+          "price": 1.416e-06,
+          "liquidity": 1634.83,
+          "volume_24h": 634300.55,
+          "captured_at": "2026-12-26T20:31:18.662453+00:00",
+          "hours_elapsed": 24.9
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:5mJramtitHE1mRUVmUhXsdqAuvMQ6JWfNsPq4nw8Npya": {
       "chain": "solana",
