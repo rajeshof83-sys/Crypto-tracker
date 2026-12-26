@@ -91317,10 +91317,17 @@
           "volume_24h": 932548.85,
           "captured_at": "2026-12-26T02:59:57.855570+00:00",
           "hours_elapsed": 6.2
+        },
+        "price_24h": {
+          "price": 1.236e-06,
+          "liquidity": 1385.59,
+          "volume_24h": 540460.16,
+          "captured_at": "2026-12-26T20:53:41.292607+00:00",
+          "hours_elapsed": 24.1
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM": {
       "chain": "solana",
