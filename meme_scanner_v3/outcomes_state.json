@@ -91261,6 +91261,13 @@
           "volume_24h": 849950.05,
           "captured_at": "2026-12-25T20:45:48.049124+00:00",
           "hours_elapsed": 1.1
+        },
+        "price_6h": {
+          "price": 6.364e-05,
+          "liquidity": 16944.67,
+          "volume_24h": 1234044.6,
+          "captured_at": "2026-12-26T02:40:45.432481+00:00",
+          "hours_elapsed": 7.0
         }
       },
       "outcome_label": null,
@@ -91284,6 +91291,19 @@
           "hours_elapsed": 1.5
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM": {
+      "chain": "solana",
+      "pair_address": "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM",
+      "symbol": "JellyStocks",
+      "tier": "T1",
+      "detection_time": "2026-12-26T02:40:35.621461+00:00",
+      "detection_price": 0.0008645,
+      "detection_liq": 68170.8,
+      "peak_price": 0.0008645,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
