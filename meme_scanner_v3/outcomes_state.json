@@ -90589,10 +90589,17 @@
           "volume_24h": 175448.69,
           "captured_at": "2026-12-21T22:42:29.935553+00:00",
           "hours_elapsed": 25.1
+        },
+        "price_7d": {
+          "price": 3.073e-06,
+          "liquidity": 4814.68,
+          "volume_24h": 31.39,
+          "captured_at": "2026-12-27T23:19:44.477691+00:00",
+          "hours_elapsed": 169.7
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg": {
       "chain": "solana",
@@ -90624,10 +90631,17 @@
           "volume_24h": 238808.05,
           "captured_at": "2026-12-21T22:42:29.935553+00:00",
           "hours_elapsed": 25.1
+        },
+        "price_7d": {
+          "price": 0.0001393,
+          "liquidity": 34799.93,
+          "volume_24h": 110712.41,
+          "captured_at": "2026-12-27T23:19:44.477691+00:00",
+          "hours_elapsed": 169.7
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF": {
       "chain": "solana",
@@ -91424,6 +91438,19 @@
           "hours_elapsed": 6.4
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:3qGy4xTzZKj4gd1icnSHbhzxvPK2WHsjAoonbk4Qzyjp": {
+      "chain": "solana",
+      "pair_address": "3qGy4xTzZKj4gd1icnSHbhzxvPK2WHsjAoonbk4Qzyjp",
+      "symbol": "BABYZOGE",
+      "tier": "T2",
+      "detection_time": "2026-12-27T23:19:36.212956+00:00",
+      "detection_price": 0.0001005,
+      "detection_liq": 26240.62,
+      "peak_price": 0.0001005,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
