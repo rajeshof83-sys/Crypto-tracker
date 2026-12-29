@@ -91583,10 +91583,17 @@
           "volume_24h": 2527463.77,
           "captured_at": "2026-12-29T07:31:42.123174+00:00",
           "hours_elapsed": 8.5
+        },
+        "price_24h": {
+          "price": 1.312e-06,
+          "liquidity": 1544.87,
+          "volume_24h": 1291139.23,
+          "captured_at": "2026-12-29T23:39:27.068167+00:00",
+          "hours_elapsed": 24.6
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ": {
       "chain": "solana",
@@ -91673,8 +91680,16 @@
       "detection_time": "2026-12-29T21:38:08.384721+00:00",
       "detection_price": 0.000391,
       "detection_liq": 40427.94,
-      "peak_price": 0.000391,
-      "captures": {},
+      "peak_price": 0.0005414,
+      "captures": {
+        "price_1h": {
+          "price": 0.0005414,
+          "liquidity": 48798.38,
+          "volume_24h": 837663.6,
+          "captured_at": "2026-12-29T23:39:27.068167+00:00",
+          "hours_elapsed": 2.0
+        }
+      },
       "outcome_label": null,
       "completed": false
     },
@@ -91687,7 +91702,15 @@
       "detection_price": 0.0002352,
       "detection_liq": 31085.32,
       "peak_price": 0.0002352,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 2.654e-06,
+          "liquidity": 2408.01,
+          "volume_24h": 397168.12,
+          "captured_at": "2026-12-29T23:39:27.068167+00:00",
+          "hours_elapsed": 2.0
+        }
+      },
       "outcome_label": null,
       "completed": false
     },
@@ -91699,7 +91722,28 @@
       "detection_time": "2026-12-29T21:38:12.613349+00:00",
       "detection_price": 0.0001002,
       "detection_liq": 26869.15,
-      "peak_price": 0.0001002,
+      "peak_price": 0.0001412,
+      "captures": {
+        "price_1h": {
+          "price": 0.0001412,
+          "liquidity": 33100.05,
+          "volume_24h": 1069857.1,
+          "captured_at": "2026-12-29T23:39:27.068167+00:00",
+          "hours_elapsed": 2.0
+        }
+      },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:Ejh263NqY86YG2k3fph2bom28WNhZPqR2fvWvrFWTynb": {
+      "chain": "solana",
+      "pair_address": "Ejh263NqY86YG2k3fph2bom28WNhZPqR2fvWvrFWTynb",
+      "symbol": "BRIAN",
+      "tier": "T1",
+      "detection_time": "2026-12-29T23:39:11.063447+00:00",
+      "detection_price": 0.0001043,
+      "detection_liq": 21371.81,
+      "peak_price": 0.0001043,
       "captures": {},
       "outcome_label": null,
       "completed": false
