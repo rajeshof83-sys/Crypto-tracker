@@ -91589,8 +91589,16 @@
       "detection_time": "2026-12-29T07:31:18.208816+00:00",
       "detection_price": 0.0002776,
       "detection_liq": 36019.21,
-      "peak_price": 0.0002776,
-      "captures": {},
+      "peak_price": 0.0004606,
+      "captures": {
+        "price_1h": {
+          "price": 0.0004606,
+          "liquidity": 47821.47,
+          "volume_24h": 1370224.41,
+          "captured_at": "2026-12-29T09:36:40.007257+00:00",
+          "hours_elapsed": 2.1
+        }
+      },
       "outcome_label": null,
       "completed": false
     },
@@ -91602,8 +91610,16 @@
       "detection_time": "2026-12-29T07:31:25.296875+00:00",
       "detection_price": 0.0002864,
       "detection_liq": 35183.18,
-      "peak_price": 0.0002864,
-      "captures": {},
+      "peak_price": 0.0003271,
+      "captures": {
+        "price_1h": {
+          "price": 0.0003271,
+          "liquidity": 38097.75,
+          "volume_24h": 898728.52,
+          "captured_at": "2026-12-29T09:36:40.007257+00:00",
+          "hours_elapsed": 2.1
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
