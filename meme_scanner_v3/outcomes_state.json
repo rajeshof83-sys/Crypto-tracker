@@ -90848,10 +90848,17 @@
           "volume_24h": 1220005.71,
           "captured_at": "2026-12-23T21:38:18.244835+00:00",
           "hours_elapsed": 24.8
+        },
+        "price_7d": {
+          "price": 5.144e-06,
+          "liquidity": 4450.33,
+          "volume_24h": 530.12,
+          "captured_at": "2026-12-29T21:38:23.363905+00:00",
+          "hours_elapsed": 168.8
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy": {
       "chain": "solana",
@@ -91655,6 +91662,45 @@
           "hours_elapsed": 1.0
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:G9sHS1uvujR2vHWG16NHARpmv1hsXmCF9F2JN2ZDBGDE": {
+      "chain": "solana",
+      "pair_address": "G9sHS1uvujR2vHWG16NHARpmv1hsXmCF9F2JN2ZDBGDE",
+      "symbol": "2027",
+      "tier": "T1",
+      "detection_time": "2026-12-29T21:38:08.384721+00:00",
+      "detection_price": 0.000391,
+      "detection_liq": 40427.94,
+      "peak_price": 0.000391,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:22FYW2RF9wJBzWmJr3XTXQVF1dEGfD5AUpWiUwXF7jRq": {
+      "chain": "solana",
+      "pair_address": "22FYW2RF9wJBzWmJr3XTXQVF1dEGfD5AUpWiUwXF7jRq",
+      "symbol": "Wifyear",
+      "tier": "T1",
+      "detection_time": "2026-12-29T21:38:10.785374+00:00",
+      "detection_price": 0.0002352,
+      "detection_liq": 31085.32,
+      "peak_price": 0.0002352,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:3XtpDUb3b8biCJwPbQaYBW9y2iuqroMBJLTosy4hWeeH": {
+      "chain": "solana",
+      "pair_address": "3XtpDUb3b8biCJwPbQaYBW9y2iuqroMBJLTosy4hWeeH",
+      "symbol": "MEME2027",
+      "tier": "T1",
+      "detection_time": "2026-12-29T21:38:12.613349+00:00",
+      "detection_price": 0.0001002,
+      "detection_liq": 26869.15,
+      "peak_price": 0.0001002,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
