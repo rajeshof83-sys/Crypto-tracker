@@ -91526,7 +91526,7 @@
       "detection_time": "2026-12-28T06:33:28.783174+00:00",
       "detection_price": 0.0005016,
       "detection_liq": 48183.62,
-      "peak_price": 0.0005016,
+      "peak_price": 0.001438,
       "captures": {
         "price_1h": {
           "price": 0.0004616,
@@ -91541,6 +91541,13 @@
           "volume_24h": 2424832.69,
           "captured_at": "2026-12-28T14:42:59.342939+00:00",
           "hours_elapsed": 8.2
+        },
+        "price_24h": {
+          "price": 0.001438,
+          "liquidity": 96782.1,
+          "volume_24h": 3864909.45,
+          "captured_at": "2026-12-29T07:31:42.123174+00:00",
+          "hours_elapsed": 25.0
         }
       },
       "outcome_label": null,
@@ -91562,8 +91569,41 @@
           "volume_24h": 1327212.1,
           "captured_at": "2026-12-29T00:16:23.536163+00:00",
           "hours_elapsed": 1.2
+        },
+        "price_6h": {
+          "price": 1.369e-06,
+          "liquidity": 1602.6,
+          "volume_24h": 2527463.77,
+          "captured_at": "2026-12-29T07:31:42.123174+00:00",
+          "hours_elapsed": 8.5
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ": {
+      "chain": "solana",
+      "pair_address": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
+      "symbol": "QUANT",
+      "tier": "T1",
+      "detection_time": "2026-12-29T07:31:18.208816+00:00",
+      "detection_price": 0.0002776,
+      "detection_liq": 36019.21,
+      "peak_price": 0.0002776,
+      "captures": {},
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV": {
+      "chain": "solana",
+      "pair_address": "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV",
+      "symbol": "SI",
+      "tier": "T1",
+      "detection_time": "2026-12-29T07:31:25.296875+00:00",
+      "detection_price": 0.0002864,
+      "detection_liq": 35183.18,
+      "peak_price": 0.0002864,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
