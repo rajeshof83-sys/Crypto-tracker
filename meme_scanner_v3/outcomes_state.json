@@ -91128,10 +91128,17 @@
           "volume_24h": 244572.71,
           "captured_at": "2026-12-24T19:50:46.103872+00:00",
           "hours_elapsed": 24.0
+        },
+        "price_7d": {
+          "price": 0.0001192,
+          "liquidity": 26105.06,
+          "volume_24h": 163984.36,
+          "captured_at": "2026-12-30T21:24:48.404035+00:00",
+          "hours_elapsed": 169.6
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf": {
       "chain": "solana",
