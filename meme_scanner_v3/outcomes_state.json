@@ -91044,10 +91044,17 @@
           "volume_24h": 461618.18,
           "captured_at": "2026-12-24T16:53:36.939321+00:00",
           "hours_elapsed": 24.9
+        },
+        "price_7d": {
+          "price": 7.633e-06,
+          "liquidity": 6005.56,
+          "volume_24h": 9648.16,
+          "captured_at": "2026-12-30T16:26:14.723001+00:00",
+          "hours_elapsed": 168.4
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     },
     "solana:BVxQndQhSnm7GNaDPVJAaWSFCD7gSNZZtUtWJNTpkmnN": {
       "chain": "solana",
@@ -91863,6 +91870,13 @@
           "volume_24h": 435355.57,
           "captured_at": "2026-12-30T13:02:14.622200+00:00",
           "hours_elapsed": 3.1
+        },
+        "price_6h": {
+          "price": 9.123e-05,
+          "liquidity": 23025.81,
+          "volume_24h": 352315.29,
+          "captured_at": "2026-12-30T16:26:14.723001+00:00",
+          "hours_elapsed": 6.5
         }
       },
       "outcome_label": null,
