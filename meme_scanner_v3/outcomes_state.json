@@ -91779,7 +91779,15 @@
       "detection_price": 0.0002006,
       "detection_liq": 28999.42,
       "peak_price": 0.0002006,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 0.0001419,
+          "liquidity": 24344.3,
+          "volume_24h": 457577.68,
+          "captured_at": "2026-12-30T02:18:01.384924+00:00",
+          "hours_elapsed": 1.4
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
