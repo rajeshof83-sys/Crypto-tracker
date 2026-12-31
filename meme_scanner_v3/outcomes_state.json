@@ -91954,7 +91954,15 @@
       "detection_price": 0.0001771,
       "detection_liq": 27584.4,
       "peak_price": 0.0001771,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 2.566e-05,
+          "liquidity": 9924.82,
+          "volume_24h": 394800.63,
+          "captured_at": "2026-12-31T07:00:59.838296+00:00",
+          "hours_elapsed": 4.7
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
