@@ -91905,6 +91905,13 @@
           "volume_24h": 635920.71,
           "captured_at": "2026-12-30T06:57:18.394791+00:00",
           "hours_elapsed": 6.0
+        },
+        "price_24h": {
+          "price": 8.322e-05,
+          "liquidity": 19313.44,
+          "volume_24h": 444370.47,
+          "captured_at": "2026-12-31T02:18:31.722043+00:00",
+          "hours_elapsed": 25.4
         }
       },
       "outcome_label": null,
@@ -91935,6 +91942,19 @@
           "hours_elapsed": 6.5
         }
       },
+      "outcome_label": null,
+      "completed": false
+    },
+    "solana:CtcQQdVBN6jBio3yEfTv1zLyi3V1D4HUM2wd72NPps2g": {
+      "chain": "solana",
+      "pair_address": "CtcQQdVBN6jBio3yEfTv1zLyi3V1D4HUM2wd72NPps2g",
+      "symbol": "WIFYEAR",
+      "tier": "T2",
+      "detection_time": "2026-12-31T02:18:19.279832+00:00",
+      "detection_price": 0.0001771,
+      "detection_liq": 27584.4,
+      "peak_price": 0.0001771,
+      "captures": {},
       "outcome_label": null,
       "completed": false
     }
