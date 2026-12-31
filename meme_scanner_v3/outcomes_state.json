@@ -91232,7 +91232,7 @@
       "detection_time": "2026-12-24T19:07:36.479620+00:00",
       "detection_price": 6.413e-05,
       "detection_liq": 20263.72,
-      "peak_price": 9.584e-05,
+      "peak_price": 0.0002506,
       "captures": {
         "price_1h": {
           "price": 9.584e-05,
@@ -91254,10 +91254,17 @@
           "volume_24h": 312921.58,
           "captured_at": "2026-12-25T19:38:51.314649+00:00",
           "hours_elapsed": 24.5
+        },
+        "price_7d": {
+          "price": 0.0002506,
+          "liquidity": 42294.57,
+          "volume_24h": 86380.97,
+          "captured_at": "2026-12-31T21:29:36.580766+00:00",
+          "hours_elapsed": 170.4
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "moon",
+      "completed": true
     },
     "solana:7MzxhgG1t8Ecfkzkezk2ydkTMmQBeUKedx1GjUYZcFrJ": {
       "chain": "solana",
@@ -91289,10 +91296,17 @@
           "volume_24h": 136664.02,
           "captured_at": "2026-12-25T22:13:53.516234+00:00",
           "hours_elapsed": 25.4
+        },
+        "price_7d": {
+          "price": 0.0001019,
+          "liquidity": 21086.85,
+          "volume_24h": 7867.84,
+          "captured_at": "2026-12-31T21:29:36.580766+00:00",
+          "hours_elapsed": 168.7
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "flat",
+      "completed": true
     },
     "solana:HVtbbrmpnchrebGpsKBWdcpRx3M5dfAdU9CgMFTDg8dS": {
       "chain": "solana",
