@@ -91212,10 +91212,17 @@
           "volume_24h": 1171706.96,
           "captured_at": "2026-12-25T12:29:51.875561+00:00",
           "hours_elapsed": 24.6
+        },
+        "price_7d": {
+          "price": 3.816e-05,
+          "liquidity": 20992.85,
+          "volume_24h": 15146.85,
+          "captured_at": "2026-12-31T13:22:50.320648+00:00",
+          "hours_elapsed": 169.5
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "moon",
+      "completed": true
     },
     "bsc:0x8374FC2b6e182BEa715d4Af2764D965dd7E9cAD1": {
       "chain": "bsc",
