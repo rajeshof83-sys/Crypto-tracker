@@ -92017,7 +92017,15 @@
       "detection_price": 8.516e-05,
       "detection_liq": 18310.17,
       "peak_price": 8.516e-05,
-      "captures": {},
+      "captures": {
+        "price_1h": {
+          "price": 6.552e-05,
+          "liquidity": 15768.73,
+          "volume_24h": 129378.95,
+          "captured_at": "2027-01-01T21:47:21.239596+00:00",
+          "hours_elapsed": 4.1
+        }
+      },
       "outcome_label": null,
       "completed": false
     }
