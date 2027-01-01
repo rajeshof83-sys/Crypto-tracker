@@ -91996,10 +91996,17 @@
           "volume_24h": 397930.05,
           "captured_at": "2026-12-31T10:23:28.332640+00:00",
           "hours_elapsed": 8.1
+        },
+        "price_24h": {
+          "price": 6.014e-06,
+          "liquidity": 4225.93,
+          "volume_24h": 7630.4,
+          "captured_at": "2027-01-01T07:25:49.744136+00:00",
+          "hours_elapsed": 29.1
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "rug",
+      "completed": true
     }
   }
 }
