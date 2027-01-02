@@ -91478,10 +91478,17 @@
           "volume_24h": 164593.27,
           "captured_at": "2026-12-27T17:03:13.215619+00:00",
           "hours_elapsed": 24.6
+        },
+        "price_7d": {
+          "price": 6.844e-05,
+          "liquidity": 16756.2,
+          "volume_24h": 68546.88,
+          "captured_at": "2027-01-02T16:59:57.076232+00:00",
+          "hours_elapsed": 168.6
         }
       },
-      "outcome_label": null,
-      "completed": false
+      "outcome_label": "winner",
+      "completed": true
     },
     "bsc:0xa2fCd5F78E8fAD0940B30F3815e20b44aE1B4d74": {
       "chain": "bsc",
